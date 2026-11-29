@@ -1,5 +1,48 @@
 [
  {
+  "slug": "copper-below-september-record-2008-2011-peaks",
+  "title": "Copper Is Roughly a Fifth Below Its September Record. Here Is What Followed the 2008 and 2011 Peaks.",
+  "category": "precedents",
+  "filterBucket": "precedents",
+  "tags": [
+   {
+    "label": "📊 Historical Precedents",
+    "cls": "tag-hpi"
+   }
+  ],
+  "excerpt": "Copper has fallen this far from a record before: after its May 2008 high it fell as much as 64% by December and recovered within two years, while after the early-2011 record it bottomed near $1.95 a pound in early 2016 and did not set a new high until 2021. LME copper touched $11,574.70 a tonne on 25 November, its weakest since December 2025 and roughly a fifth below September's record, with doubts about AI-related spending and US interest rates cited this time, so the precedents describe past paths rather than a forecast.",
+  "snapItems": [
+   {
+    "label": "Comex record, 9 Sep 2026 (INN)",
+    "val": "$6.89/lb",
+    "cls": "accent"
+   },
+   {
+    "label": "LME low, 25 Nov 2026 (Tradingpedia)",
+    "val": "$11,574.70/t",
+    "cls": ""
+   },
+   {
+    "label": "Fall from May 2008 record by Dec 2008 (Business Standard)",
+    "val": "−64%",
+    "cls": "amber"
+   }
+  ],
+  "date": "2026-11-29",
+  "readtime": "4 min read",
+  "sources": [
+   "https://www.nasdaq.com/articles/what-was-highest-price-copper",
+   "https://www.tradingpedia.com/2026/11/26/uk-mining-shares-climb-as-copper-bounces-off-recent-lows/",
+   "https://leprivatebanker.com/2026/11/27/copper-rebounds-from-an-11-month-low-as-tech-rally-and-short-covering-lift-industrial-metals/",
+   "https://finance.biggo.com/news/90dc77d9-dfc6-46d4-9474-2f39a69ce7b6",
+   "https://theedgemalaysia.com/node/824866",
+   "https://www.reporteminero.cl/noticia/noticias/2026/11/cobre-rebota-escasez-fisica-china-trafigura-record",
+   "https://www.business-standard.com/article/markets/copper-at-3-yr-low-108120501081_1.html",
+   "https://www.winton.com/longer-view/copper-bottomed-booms-and-busts",
+   "https://www.fastmarkets.com/insights/2016-review-base-metals-performance-metals-recover-from-annus-horribilis-to-close-positive/"
+  ]
+ },
+ {
   "slug": "anthropic-below-ipo-price-facebook-uber-precedents",
   "title": "Anthropic Slipped Below Its IPO Price, Then Climbed Back. Facebook Took 14 Months; Uber Took Four Weeks.",
   "category": "ai",
