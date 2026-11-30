@@ -1,18 +1,18 @@
 {
  "version": 3,
- "generated_at": "2026-11-23T04:20:38Z",
+ "generated_at": "2026-11-30T04:23:03Z",
  "delay_days": 30,
- "as_of": "2026-10-24 04:08:27.554435+00:00",
+ "as_of": "2026-10-31 04:20:41.311451+00:00",
  "lenses": {
   "crypto": {
    "enabled": true,
    "items": [
     {
      "entity": "bitcoin",
-     "score": 0.8728,
+     "score": 0.873,
      "rank": 1,
      "components": {
-      "signal_quality": 0.9425,
+      "signal_quality": 0.9433,
       "source_breadth": 1.0,
       "behaviour": 0.7325,
       "outcome": 0.6,
@@ -25,41 +25,41 @@
       "Source breadth"
      ],
      "evidence": {
-      "observations": 3230,
+      "observations": 3407,
       "sources": 5,
-      "avg_signal_score": 0.742,
+      "avg_signal_score": 0.743,
       "source_types": [
        "Market data",
        "Developer activity",
-       "Protocol announcements",
-       "Public attention"
+       "Public attention",
+       "Protocol announcements"
       ],
       "behaviours": [
        {
         "pattern": "momentum",
-        "n": 3222
+        "n": 3399
        },
        {
         "pattern": "repeated_appearance",
-        "n": 3221
+        "n": 3398
        },
        {
         "pattern": "multi_source",
-        "n": 2326
+        "n": 2503
        },
        {
         "pattern": "cross_domain",
-        "n": 2326
+        "n": 2503
        }
       ]
      }
     },
     {
      "entity": "arbitrum",
-     "score": 0.8339,
+     "score": 0.8338,
      "rank": 2,
      "components": {
-      "signal_quality": 0.9652,
+      "signal_quality": 0.9649,
       "source_breadth": 0.7737,
       "behaviour": 0.7325,
       "outcome": 0.6,
@@ -72,40 +72,40 @@
       "Outcome"
      ],
      "evidence": {
-      "observations": 2800,
+      "observations": 2980,
       "sources": 3,
       "avg_signal_score": 0.766,
       "source_types": [
        "Market data",
-       "Protocol announcements",
-       "Developer activity"
+       "Developer activity",
+       "Protocol announcements"
       ],
       "behaviours": [
        {
         "pattern": "momentum",
-        "n": 2797
+        "n": 2977
        },
        {
         "pattern": "repeated_appearance",
-        "n": 2796
+        "n": 2976
        },
        {
         "pattern": "multi_source",
-        "n": 2649
+        "n": 2829
        },
        {
         "pattern": "cross_domain",
-        "n": 216
+        "n": 396
        }
       ]
      }
     },
     {
      "entity": "hyperliquid",
-     "score": 0.8188,
+     "score": 0.819,
      "rank": 3,
      "components": {
-      "signal_quality": 0.948,
+      "signal_quality": 0.9485,
       "source_breadth": 0.7737,
       "behaviour": 0.6309,
       "outcome": 0.6,
@@ -118,9 +118,9 @@
       "Outcome"
      ],
      "evidence": {
-      "observations": 3212,
+      "observations": 3388,
       "sources": 3,
-      "avg_signal_score": 0.767,
+      "avg_signal_score": 0.768,
       "source_types": [
        "Market data",
        "Protocol announcements",
@@ -129,25 +129,25 @@
       "behaviours": [
        {
         "pattern": "momentum",
-        "n": 3208
+        "n": 3384
        },
        {
         "pattern": "repeated_appearance",
-        "n": 3207
+        "n": 3383
        },
        {
         "pattern": "multi_source",
-        "n": 2966
+        "n": 3142
        }
       ]
      }
     },
     {
      "entity": "uniswap",
-     "score": 0.8187,
+     "score": 0.8189,
      "rank": 4,
      "components": {
-      "signal_quality": 0.9476,
+      "signal_quality": 0.9481,
       "source_breadth": 0.7737,
       "behaviour": 0.6309,
       "outcome": 0.6,
@@ -160,9 +160,9 @@
       "Outcome"
      ],
      "evidence": {
-      "observations": 3204,
+      "observations": 3379,
       "sources": 3,
-      "avg_signal_score": 0.766,
+      "avg_signal_score": 0.767,
       "source_types": [
        "Market data",
        "Governance activity",
@@ -171,25 +171,25 @@
       "behaviours": [
        {
         "pattern": "momentum",
-        "n": 3202
+        "n": 3377
        },
        {
         "pattern": "repeated_appearance",
-        "n": 3201
+        "n": 3376
        },
        {
         "pattern": "multi_source",
-        "n": 2340
+        "n": 2515
        }
       ]
      }
     },
     {
      "entity": "ethereum",
-     "score": 0.8114,
+     "score": 0.8111,
      "rank": 5,
      "components": {
-      "signal_quality": 0.9214,
+      "signal_quality": 0.9205,
       "source_breadth": 0.7737,
       "behaviour": 0.6309,
       "outcome": 0.6,
@@ -202,9 +202,9 @@
       "Outcome"
      ],
      "evidence": {
-      "observations": 2685,
+      "observations": 2849,
       "sources": 3,
-      "avg_signal_score": 0.71,
+      "avg_signal_score": 0.708,
       "source_types": [
        "Market data",
        "Protocol announcements",
@@ -213,25 +213,25 @@
       "behaviours": [
        {
         "pattern": "momentum",
-        "n": 2668
+        "n": 2832
        },
        {
         "pattern": "repeated_appearance",
-        "n": 2667
+        "n": 2831
        },
        {
         "pattern": "multi_source",
-        "n": 2423
+        "n": 2587
        }
       ]
      }
     },
     {
      "entity": "nexo",
-     "score": 0.7997,
+     "score": 0.8,
      "rank": 6,
      "components": {
-      "signal_quality": 0.9587,
+      "signal_quality": 0.9598,
       "source_breadth": 0.6131,
       "behaviour": 0.7325,
       "outcome": 0.6,
@@ -244,9 +244,9 @@
       "Outcome"
      ],
      "evidence": {
-      "observations": 3076,
+      "observations": 3244,
       "sources": 2,
-      "avg_signal_score": 0.783,
+      "avg_signal_score": 0.785,
       "source_types": [
        "Market data",
        "On-chain data"
@@ -254,29 +254,29 @@
       "behaviours": [
        {
         "pattern": "momentum",
-        "n": 3074
+        "n": 3242
        },
        {
         "pattern": "repeated_appearance",
-        "n": 3073
+        "n": 3241
        },
        {
         "pattern": "multi_source",
-        "n": 1538
+        "n": 1706
        },
        {
         "pattern": "cross_domain",
-        "n": 1538
+        "n": 1706
        }
       ]
      }
     },
     {
      "entity": "kucoin",
-     "score": 0.7984,
+     "score": 0.7983,
      "rank": 7,
      "components": {
-      "signal_quality": 0.9541,
+      "signal_quality": 0.9537,
       "source_breadth": 0.6131,
       "behaviour": 0.7325,
       "outcome": 0.6,
@@ -289,7 +289,7 @@
       "Outcome"
      ],
      "evidence": {
-      "observations": 3073,
+      "observations": 3241,
       "sources": 2,
       "avg_signal_score": 0.776,
       "source_types": [
@@ -299,19 +299,19 @@
       "behaviours": [
        {
         "pattern": "momentum",
-        "n": 3070
+        "n": 3238
        },
        {
         "pattern": "repeated_appearance",
-        "n": 3069
+        "n": 3237
        },
        {
         "pattern": "multi_source",
-        "n": 369
+        "n": 537
        },
        {
         "pattern": "cross_domain",
-        "n": 369
+        "n": 537
        }
       ]
      }
@@ -321,7 +321,7 @@
      "score": 0.7968,
      "rank": 8,
      "components": {
-      "signal_quality": 0.9481,
+      "signal_quality": 0.9482,
       "source_breadth": 0.6131,
       "behaviour": 0.7325,
       "outcome": 0.6,
@@ -334,7 +334,7 @@
       "Outcome"
      ],
      "evidence": {
-      "observations": 3072,
+      "observations": 3240,
       "sources": 2,
       "avg_signal_score": 0.767,
       "source_types": [
@@ -344,19 +344,19 @@
       "behaviours": [
        {
         "pattern": "momentum",
-        "n": 3070
+        "n": 3238
        },
        {
         "pattern": "repeated_appearance",
-        "n": 3069
+        "n": 3237
        },
        {
         "pattern": "multi_source",
-        "n": 2072
+        "n": 2240
        },
        {
         "pattern": "cross_domain",
-        "n": 2072
+        "n": 2240
        }
       ]
      }
@@ -378,11 +378,11 @@
  },
  "case": {
   "entity": "ethereum",
-  "scored_at": "2026-10-24 04:08:27.554435+00:00",
-  "score": 0.8114,
+  "scored_at": "2026-10-31 04:20:41.311451+00:00",
+  "score": 0.8111,
   "rank": 5,
   "components": {
-   "signal_quality": 0.9214,
+   "signal_quality": 0.9205,
    "source_breadth": 0.7737,
    "behaviour": 0.6309,
    "outcome": 0.6,
@@ -395,9 +395,9 @@
    "Outcome"
   ],
   "evidence": {
-   "observations": 2685,
+   "observations": 2849,
    "sources": 3,
-   "avg_signal_score": 0.71,
+   "avg_signal_score": 0.708,
    "source_types": [
     "Market data",
     "Protocol announcements",
@@ -406,15 +406,15 @@
    "behaviours": [
     {
      "pattern": "momentum",
-     "n": 2668
+     "n": 2832
     },
     {
      "pattern": "repeated_appearance",
-     "n": 2667
+     "n": 2831
     },
     {
      "pattern": "multi_source",
-     "n": 2423
+     "n": 2587
     }
    ]
   }
@@ -436,7 +436,7 @@
   ]
  },
  "library": {
-  "as_of": "2026-11-23",
+  "as_of": "2026-11-30",
   "candidates": {
    "PROMOTED": 91,
    "REJECTED": 43,
