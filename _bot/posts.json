@@ -1,5 +1,48 @@
 [
  {
+  "slug": "pokemon-print-glut-junk-wax-beanie-precedents",
+  "title": "Pokémon Has Printed More Than 85 Billion Cards. Baseball Cards and Beanie Babies Show What Earlier Gluts Did.",
+  "category": "pokemon",
+  "filterBucket": "pokemon",
+  "tags": [
+   {
+    "label": "🃏 Pokémon",
+    "cls": "tag-pokemon"
+   }
+  ],
+  "excerpt": "Yes, collecting booms have been undone by supply before: baseball cards in the junk wax era of the late 1980s and early 1990s, and Beanie Babies at the end of the 1990s, both saw prices for most items fall for years once production caught up with demand. Pokémon production is now at record levels, with more than 85 billion cards printed since 1996 and a major card maker, Cartamundi, investing €200 million in new capacity, but the precedents describe past paths rather than a forecast.",
+  "snapItems": [
+   {
+    "label": "Pokémon cards printed since 1996 (TPC via Kotaku)",
+    "val": "85bn+",
+    "cls": "accent"
+   },
+   {
+    "label": "Printed in the latest year (Kotaku)",
+    "val": "10%+ of all",
+    "cls": ""
+   },
+   {
+    "label": "Cartamundi investment, 2026–27 (Belga)",
+    "val": "€200m",
+    "cls": "amber"
+   }
+  ],
+  "date": "2026-11-30",
+  "readtime": "5 min read",
+  "sources": [
+   "https://kotaku.com/10-billion-pokemon-cards-were-printed-last-year-and-it-still-wasnt-enough-2000699977",
+   "https://comicbook.com/gaming/news/new-report-confirms-pokemon-tcg-massively-increased-production-in-2026-but-its-still-not-enough/",
+   "https://www.belganewsagency.eu/turnhout-based-game-manufacturer-invests-200m-euros-to-expand-trading-card-production",
+   "https://cartamundi.com/en/press/cartamundi-expands-production-facility-in-turnhout-to-accommodate-growing-demand-for-collectible-cards-creating-50-new-jobs",
+   "https://kotaku.com/pokemon-tcg-30th-anniversary-set-prices-scalpers-resale-reddit-2000736052",
+   "https://www.ajc.com/sports/why-baseball-cards-aren-worth-what-they-used/J16PvGQinHhdfIr0PtRbNM/",
+   "https://www.cardboardconnection.com/why-sports-cards-early-90s-worthless",
+   "https://www.history.com/articles/how-the-beanie-baby-craze-came-to-a-crashing-end",
+   "https://www.cbsnews.com/news/1999-flashback-the-day-beanie-babies-died/"
+  ]
+ },
+ {
   "slug": "copper-below-september-record-2008-2011-peaks",
   "title": "Copper Is Roughly a Fifth Below Its September Record. Here Is What Followed the 2008 and 2011 Peaks.",
   "category": "precedents",
