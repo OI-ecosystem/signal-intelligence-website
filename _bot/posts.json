@@ -1,5 +1,52 @@
 [
  {
+  "slug": "bitcoin-eight-week-losing-streak-past-streaks",
+  "title": "Bitcoin Has Fallen for Eight Straight Weeks. Here Is What Followed the Last Long Losing Streaks.",
+  "category": "crypto",
+  "filterBucket": "crypto",
+  "tags": [
+   {
+    "label": "⬡ Crypto",
+    "cls": "tag-crypto"
+   }
+  ],
+  "excerpt": "Yes, bitcoin has strung together long weekly losing runs before, most recently a record nine weeks in spring 2022, and in both 2022 and 2014 to 2015 the streak was followed by further falls before a lasting low formed. The current run of eight weekly declines took bitcoin below $60,000 on a weekly closing basis, but those earlier paths are history, not a forecast.",
+  "snapItems": [
+   {
+    "label": "Consecutive weekly declines (Bitcoin Magazine)",
+    "val": "8 weeks",
+    "cls": "accent"
+   },
+   {
+    "label": "Bitcoin in November 2026 (CoinGlass via Cointelegraph)",
+    "val": "About −23%",
+    "cls": ""
+   },
+   {
+    "label": "Spot bitcoin ETF outflows, Nov to 27 Nov (Bitcoin Magazine)",
+    "val": "$5.78bn",
+    "cls": "amber"
+   }
+  ],
+  "date": "2026-12-01",
+  "readtime": "4 min read",
+  "sources": [
+   "https://bitcoinmagazine.com/markets/bitcoin-price-trades-november-closes",
+   "https://www.digitaltoday.co.kr/en/view/133385/bitcoin-extends-decline-for-eighth-straight-week-can-it-regain-60000",
+   "https://cointelegraph.com/markets/worst-november-three-things-know-bitcoin-this-week",
+   "https://www.coindesk.com/tech/2026/11/30/live-news-tech-futures-rise-premarket-as-bitcoin-holds-near-usd59-000",
+   "https://fortune.com/article/price-of-bitcoin-11-30-2026/",
+   "https://cointelegraph.com/markets/bitcoin-to-set-a-new-record-9-week-losing-streak-with-btc-price-down-22-in-may",
+   "https://forklog.com/en/bitcoin-records-nine-week-streak-of-declines/",
+   "https://www.bloomberg.com/news/articles/2022-05-27/bitcoin-extends-worst-losing-streak-since-2011-as-crypto-swoons",
+   "https://www.coindesk.com/markets/2022/11/09/bitcoin-falls-below-17k-amid-latest-ftx-meltdown/",
+   "https://www.kitco.com/news/article/2022-11-21/fear-takes-over-crypto-market-btc-dips-multi-year-low-15480",
+   "https://techcrunch.com/2024/03/05/bitcoin-hits-new-all-time-high-passing-69000-for-first-time-since-november-2021",
+   "https://time.com/10657/mt-gox-bitcoin-bankruptcy/",
+   "https://fortune.com/2015/01/14/bitcoin-continues-downward-spiral-plunges-below-200/"
+  ]
+ },
+ {
   "slug": "pokemon-print-glut-junk-wax-beanie-precedents",
   "title": "Pokémon Has Printed More Than 85 Billion Cards. Baseball Cards and Beanie Babies Show What Earlier Gluts Did.",
   "category": "pokemon",
