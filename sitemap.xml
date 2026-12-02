@@ -7,7 +7,7 @@
   </url>
   <url>
     <loc>https://signal333.com/blog.html</loc>
-    <lastmod>2026-12-01</lastmod>
+    <lastmod>2026-12-02</lastmod>
     <changefreq>daily</changefreq>
     <priority>0.9</priority>
   </url>
@@ -50,6 +50,12 @@
     <loc>https://signal333.com/disclaimer.html</loc>
     <changefreq>monthly</changefreq>
     <priority>0.6</priority>
+  </url>
+  <url>
+    <loc>https://signal333.com/blog_articles/chip-market-doubling-2026-past-chip-booms.html</loc>
+    <lastmod>2026-12-02</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.7</priority>
   </url>
   <url>
     <loc>https://signal333.com/blog_articles/bitcoin-eight-week-losing-streak-past-streaks.html</loc>
