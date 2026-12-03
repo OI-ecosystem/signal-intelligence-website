@@ -1,5 +1,47 @@
 [
  {
+  "slug": "psa-gold-mega-grading-halt-milk-spot-precedents",
+  "title": "PSA Has Stopped Grading Gold Mega Pokémon Cards. Silver Coins Faced a Similar Defect Before.",
+  "category": "pokemon",
+  "filterBucket": "pokemon",
+  "tags": [
+   {
+    "label": "🃏 Pokémon",
+    "cls": "tag-pokemon"
+   }
+  ],
+  "excerpt": "Yes, something close to this has happened before: coin graders faced a maker’s defect, “milk spots” on modern silver coins, that could appear after grading, and they excluded it from their guarantees while the market split spotted and spot-free coins. PSA has now stopped grading nine English gold Mega Hyper Rare Pokémon cards over a foil defect, and PSA 10 prices jumped, but the precedents, including the 1989 Billy Ripken error card, describe past paths rather than a forecast.",
+  "snapItems": [
+   {
+    "label": "Cards PSA stopped grading (Collectibles News)",
+    "val": "9 in 7 sets",
+    "cls": "accent"
+   },
+   {
+    "label": "PSA 10 Mega Charizard X, before → after (TheGamer)",
+    "val": "$1.4k → $13.5k",
+    "cls": ""
+   },
+   {
+    "label": "PSA 10 Mega Rayquaza ex population (TheGamer)",
+    "val": "91",
+    "cls": "amber"
+   }
+  ],
+  "date": "2026-12-03",
+  "readtime": "5 min read",
+  "sources": [
+   "https://www.wargamer.com/pokemon-trading-card-game/psa-bans-mega-hyper-gold-cards",
+   "https://collectiblesnews.com/2026/11/26/psa-stops-grading-english-language-mega-hyper-rare-pokemon-cards/",
+   "https://www.thegamer.com/pokemon-tcg-gold-cards-surge-in-price-following-psa-decision/",
+   "https://www.si.com/collectibles/top-5-most-iconic-valuable-1989-fleer-baseball-cards",
+   "https://cardlines.com/billy-ripken-fuck-face-card/",
+   "https://www.pcgs.com/silver-coins-spot-policy",
+   "https://ngccoin.in/submit/coins-we-grade/white-spots",
+   "https://www.coinworld.com/news/precious-metals/royal-canadian-mint-develops-milk-spot-fix.html"
+  ]
+ },
+ {
   "slug": "chip-market-doubling-2026-past-chip-booms",
   "title": "The Chip Market Is Forecast to More Than Double This Year. Here Is What Followed the 2000, 2010 and 2018 Booms.",
   "category": "ai",
