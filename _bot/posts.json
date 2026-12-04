@@ -1,5 +1,48 @@
 [
  {
+  "slug": "bitcoin-quantum-cryptography-scare-past-security-scares",
+  "title": "Bitcoin Fell Almost 12% on a Cryptography Warning. Here Is What Followed Earlier Security Scares.",
+  "category": "crypto",
+  "filterBucket": "crypto",
+  "tags": [
+   {
+    "label": "⬡ Crypto",
+    "cls": "tag-crypto"
+   }
+  ],
+  "excerpt": "Yes, bitcoin has sold off on fears about its own security before: in 2010 and 2013 real software flaws were fixed within hours, and in December 2024 a quantum computing announcement coincided with a brief dip before a new record. This week’s fall followed a US government warning on encryption rather than a demonstrated attack on bitcoin, and those earlier paths are history, not a forecast.",
+  "snapItems": [
+   {
+    "label": "Bitcoin fall in 24 hours, 3 Dec (CoinMarketCap)",
+    "val": "−11.8%",
+    "cls": "accent"
+   },
+   {
+    "label": "Intraday low, 3 Dec (CoinMarketCap)",
+    "val": "$50,903",
+    "cls": ""
+   },
+   {
+    "label": "Long positions liquidated, 24h (CoinGlass via The Block)",
+    "val": "$1.9bn",
+    "cls": "amber"
+   }
+  ],
+  "date": "2026-12-04",
+  "readtime": "5 min read",
+  "sources": [
+   "https://www.theregister.com/security/2026/12/02/nsa-pushes-post-quantum-cryptography-but-quantum-computers-not-the-cause/5314095",
+   "https://theblock.co/news/markets/2026-12-03-bitcoin-plunges-15-amid-renewed-cryptography-warnings-as-liquidations-top-2-billion-449627",
+   "https://coinmarketcap.com/academy/article/crypto-news-today-dec-3-2026",
+   "https://en.bitcoin.it/wiki/CVE-2010-5139",
+   "https://bitcoinmagazine.com/3668/bitcoin-network-shaken-by-blockchain-fork/",
+   "https://blog.citp.princeton.edu/2015/07/28/analyzing-the-2013-bitcoin-fork-centralized-decision-making-saved-the-day/",
+   "https://www.euronews.com/business/2024/12/11/bitcoin-may-sustain-momentum-in-2025-despite-googles-quantum-chip-concerns",
+   "https://www.theblock.co/news/ecosystems/2024-12-10-quantum-threat-to-bitcoin-still-seems-decades-away-bernstein-330096",
+   "https://fortune.com/crypto/2024/12/16/bitcoin-trump-all-time-high-crypto-reserve/"
+  ]
+ },
+ {
   "slug": "psa-gold-mega-grading-halt-milk-spot-precedents",
   "title": "PSA Has Stopped Grading Gold Mega Pokémon Cards. Silver Coins Faced a Similar Defect Before.",
   "category": "pokemon",

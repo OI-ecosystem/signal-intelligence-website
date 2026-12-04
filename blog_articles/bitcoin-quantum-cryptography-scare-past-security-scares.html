@@ -1,0 +1,255 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Bitcoin Fell Almost 12% on a Cryptography Warning. Here Is What Followed Earlier Security Scares. — Signal Intelligence</title>
+<meta name="description" content="Bitcoin fell almost 12% after a US warning on encryption. We look at the 2010 overflow bug, the 2013 chain split and the 2024 Willow scare, and what followed each.">
+<link rel="canonical" href="https://signal333.com/blog_articles/bitcoin-quantum-cryptography-scare-past-security-scares.html">
+<meta property="og:type" content="article">
+<meta property="og:title" content="Bitcoin Fell Almost 12% on a Cryptography Warning. Here Is What Followed Earlier Security Scares.">
+<meta property="og:description" content="Bitcoin fell almost 12% after a US warning on encryption. We look at the 2010 overflow bug, the 2013 chain split and the 2024 Willow scare, and what followed each.">
+<meta property="og:url" content="https://signal333.com/blog_articles/bitcoin-quantum-cryptography-scare-past-security-scares.html">
+<meta property="article:published_time" content="2026-12-04">
+<script type="application/ld+json">{"@context":"https://schema.org","@type":"Article","headline":"Bitcoin Fell Almost 12% on a Cryptography Warning. Here Is What Followed Earlier Security Scares.","description":"Bitcoin fell almost 12% after a US warning on encryption. We look at the 2010 overflow bug, the 2013 chain split and the 2024 Willow scare, and what followed each.","datePublished":"2026-12-04","dateModified":"2026-12-04","author":{"@type":"Organization","name":"Signal Intelligence Research"},"publisher":{"@type":"Organization","name":"Signal Intelligence","url":"https://signal333.com/"},"mainEntityOfPage":"https://signal333.com/blog_articles/bitcoin-quantum-cryptography-scare-past-security-scares.html"}</script>
+<style>
+*,*::before,*::after{box-sizing:border-box;margin:0;padding:0;}
+:root{
+  --bg:#0d0f14;--bg2:#131720;--bg3:#1a1f2e;--bg4:#222840;
+  --text:#f0f0ec;--text2:#9ba3b8;--text3:#5a6278;
+  --border:rgba(255,255,255,0.08);--border2:rgba(255,255,255,0.14);
+  --blue:#3b82f6;--blue-bg:rgba(59,130,246,0.12);--blue-dark:#93c5fd;--blue-mid:#60a5fa;
+  --amber:#f59e0b;--amber-bg:rgba(245,158,11,0.12);--amber-dark:#fcd34d;
+  --green:#10b981;--green-bg:rgba(16,185,129,0.12);--green-dark:#6ee7b7;
+  --purple:#8b5cf6;--purple-bg:rgba(139,92,246,0.12);--purple-dark:#c4b5fd;
+  --radius:8px;--radius-lg:12px;--radius-xl:16px;
+}
+body{font-family:-apple-system,BlinkMacSystemFont,'Segoe UI',sans-serif;background:var(--bg);color:var(--text);font-size:15px;line-height:1.6;}
+a{color:inherit;text-decoration:none;}
+.page{max-width:760px;margin:0 auto;padding:0 20px;}
+
+/* NAV (identical to site) */
+nav{display:flex;align-items:center;justify-content:space-between;padding:22px 0 26px;border-bottom:0.5px solid var(--border);margin-bottom:40px;max-width:960px;margin-left:auto;margin-right:auto;padding-left:20px;padding-right:20px;}
+.logo{font-size:16px;font-weight:700;letter-spacing:-0.03em;color:var(--text);}
+.logo span{color:var(--blue);}
+.nav-links{display:flex;gap:4px;align-items:center;}
+.nav-links a{font-size:13px;color:var(--text2);padding:6px 12px;border-radius:var(--radius);}
+.nav-links a:hover,.nav-links a.active{color:var(--text);background:var(--bg2);}
+.nav-login{font-size:14px !important;font-weight:700 !important;color:#fff !important;}
+.btn-primary{background:var(--blue);color:#fff;border:none;font-size:13px;padding:8px 18px;border-radius:var(--radius);font-family:inherit;cursor:pointer;font-weight:500;}
+
+/* BREADCRUMB */
+.breadcrumb{font-size:12px;color:var(--text3);margin-bottom:28px;}
+.breadcrumb a{color:var(--text2);}
+.breadcrumb a:hover{color:var(--blue);}
+
+/* ARTICLE HEADER */
+.article-tags{display:flex;gap:6px;margin-bottom:18px;flex-wrap:wrap;}
+.tag{font-size:11px;padding:3px 10px;border-radius:99px;font-weight:600;}
+.tag-pokemon{background:var(--amber-bg);color:var(--amber-dark);}
+.tag-crypto{background:var(--purple-bg);color:var(--purple-dark);}
+.tag-ai{background:var(--green-bg);color:var(--green-dark);}
+.tag-watches{background:var(--blue-bg);color:var(--blue-dark);}
+.tag-hpi{background:var(--blue-bg);color:var(--blue-dark);}
+.tag-genesis{background:var(--amber-bg);color:var(--amber-dark);}
+
+article h1{font-size:34px;font-weight:800;letter-spacing:-0.03em;line-height:1.15;margin-bottom:18px;}
+.article-byline{display:flex;align-items:center;gap:10px;font-size:13px;color:var(--text3);margin-bottom:36px;padding-bottom:28px;border-bottom:0.5px solid var(--border);}
+.byline-dot{width:5px;height:5px;border-radius:50%;background:var(--text3);}
+
+/* LEAD / DEK */
+.article-lead{font-size:17px;color:var(--text2);line-height:1.7;margin-bottom:32px;font-weight:400;}
+
+/* SIGNAL SNAPSHOT — premium version */
+.snap-panel{background:var(--bg2);border:0.5px solid var(--border2);border-radius:var(--radius-xl);padding:22px 24px;margin-bottom:36px;}
+.snap-panel-label{font-size:11px;color:var(--blue-dark);text-transform:uppercase;letter-spacing:0.08em;font-weight:700;margin-bottom:16px;}
+.snap-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:14px;}
+.snap-item-label{font-size:11px;color:var(--text3);margin-bottom:4px;}
+.snap-item-val{font-size:20px;font-weight:700;letter-spacing:-0.02em;color:var(--text);}
+.snap-item-val.accent{color:var(--blue);}
+.snap-item-val.amber{color:var(--amber);}
+
+/* BODY TYPOGRAPHY */
+.article-body p{margin-bottom:22px;font-size:16px;color:var(--text2);line-height:1.75;}
+.article-body p strong{color:var(--text);font-weight:600;}
+.article-body h2{font-size:22px;font-weight:700;letter-spacing:-0.02em;color:var(--text);margin:40px 0 18px;}
+.article-body h3{font-size:17px;font-weight:700;color:var(--text);margin:32px 0 14px;}
+.article-body ul{margin:0 0 22px;padding-left:0;list-style:none;}
+.article-body ul li{font-size:15px;color:var(--text2);padding:8px 0 8px 22px;border-bottom:0.5px solid var(--border);position:relative;line-height:1.6;}
+.article-body ul li:last-child{border-bottom:none;}
+.article-body ul li::before{content:"→";position:absolute;left:0;color:var(--blue);font-weight:700;}
+
+/* PULL QUOTE / CALLOUT */
+.callout{background:var(--amber-bg);border-left:3px solid var(--amber);border-radius:var(--radius);padding:18px 22px;margin:32px 0;font-size:15px;color:var(--amber-dark);line-height:1.65;}
+.callout strong{color:var(--amber-dark);}
+
+/* HPI MINI WITHIN ARTICLE BODY */
+.hpi-inline{background:var(--bg3);border:0.5px solid var(--border);border-radius:var(--radius-lg);padding:20px;margin:32px 0;}
+.hpi-inline-header{font-size:11px;color:var(--text3);margin-bottom:14px;text-transform:uppercase;letter-spacing:0.05em;font-weight:600;}
+.hpi-inline-row{display:flex;align-items:center;justify-content:space-between;margin-bottom:10px;}
+.hpi-inline-name{font-size:13px;color:var(--text2);width:80px;flex-shrink:0;}
+.hpi-inline-bar-wrap{flex:1;margin:0 12px;height:5px;background:var(--bg4);border-radius:3px;}
+.hpi-inline-bar{height:5px;border-radius:3px;background:var(--blue);}
+.hpi-inline-score{font-size:13px;font-weight:700;color:var(--blue);width:44px;text-align:right;}
+.hpi-inline-consensus{font-size:12px;color:var(--amber);border-top:0.5px solid var(--border);padding-top:12px;margin-top:6px;}
+
+/* MID-ARTICLE CTA */
+.mid-cta{background:var(--bg2);border:0.5px solid rgba(59,130,246,0.3);border-radius:var(--radius-xl);padding:26px 28px;margin:40px 0;text-align:center;}
+.mid-cta-title{font-size:18px;font-weight:700;letter-spacing:-0.02em;margin-bottom:8px;}
+.mid-cta-sub{font-size:13px;color:var(--text2);margin-bottom:18px;max-width:440px;margin-left:auto;margin-right:auto;line-height:1.6;}
+
+/* COMPLIANCE / DISCLAIMER (in-article) */
+.article-disclaimer{font-size:12px;color:var(--text3);line-height:1.65;background:var(--bg2);border-radius:var(--radius);padding:14px 18px;margin:36px 0;}
+
+/* AUTHOR / CLOSING CTA BLOCK */
+.closing-cta{background:linear-gradient(135deg,rgba(245,158,11,0.1),rgba(59,130,246,0.08));border:1.5px solid var(--amber);border-radius:var(--radius-xl);padding:28px 32px;margin:48px 0 40px;text-align:center;}
+.closing-cta-title{font-size:21px;font-weight:800;letter-spacing:-0.03em;color:var(--amber);margin-bottom:8px;}
+.closing-cta-sub{font-size:13px;color:var(--text2);margin-bottom:20px;max-width:480px;margin-left:auto;margin-right:auto;line-height:1.6;}
+.closing-cta-actions{display:flex;gap:10px;justify-content:center;flex-wrap:wrap;}
+.btn{display:inline-block;font-size:13px;padding:10px 22px;border-radius:var(--radius);border:0.5px solid var(--border2);background:var(--bg2);color:var(--text);cursor:pointer;font-family:inherit;transition:all 0.15s;font-weight:500;}
+.btn:hover{background:var(--bg3);}
+.btn-amber{background:var(--amber);color:#0d0f14;border-color:var(--amber);font-weight:700;}
+.btn-amber:hover{background:var(--amber-dark);}
+
+/* RELATED ARTICLES */
+.related-label{font-size:11px;color:var(--blue);text-transform:uppercase;letter-spacing:0.1em;font-weight:700;margin-bottom:16px;}
+.related-grid{display:grid;grid-template-columns:1fr 1fr;gap:14px;margin-bottom:48px;}
+.related-card{background:var(--bg2);border:0.5px solid var(--border);border-radius:var(--radius-lg);padding:18px;transition:border-color 0.15s;}
+.related-card:hover{border-color:var(--border2);}
+.related-card-tag{font-size:11px;color:var(--text3);margin-bottom:8px;}
+.related-card-title{font-size:14px;font-weight:700;line-height:1.35;margin-bottom:6px;}
+.related-card-link{font-size:12px;color:var(--blue);font-weight:500;}
+
+/* FOOTER (identical to site) */
+footer{border-top:0.5px solid var(--border);padding:28px 0;display:flex;justify-content:space-between;align-items:flex-start;flex-wrap:wrap;gap:16px;margin-bottom:20px;max-width:960px;margin-left:auto;margin-right:auto;padding-left:20px;padding-right:20px;}
+.footer-logo{font-size:14px;font-weight:700;letter-spacing:-0.02em;}
+.footer-logo span{color:var(--blue);}
+.footer-links{display:flex;flex-wrap:wrap;}
+.footer-link{font-size:12px;color:var(--text3);margin-left:20px;}
+.footer-link:hover{color:var(--text2);}
+.footer-disclaimer{font-size:11px;color:var(--text3);line-height:1.6;width:100%;max-width:600px;margin-top:4px;}
+
+@media(max-width:640px){
+  .snap-grid{grid-template-columns:1fr 1fr;}
+  .related-grid{grid-template-columns:1fr;}
+  article h1{font-size:26px;}
+}
+</style>
+<!-- Lemon Squeezy affiliate tracking (approved by Garry, 7 Nov 2026) -->
+<script>window.lemonSqueezyAffiliateConfig = { store: "opportunity-intelligence" };</script>
+<script src="https://lmsqueezy.com/affiliate.js" defer></script>
+</head>
+<body>
+
+<!-- NAV -->
+<nav>
+  <a href="../index.html" class="logo">Signal<span>.</span>Intelligence</a>
+  <div class="nav-links">
+    <a href="../index.html#how">How it works</a>
+    <a href="../historical-cases.html">Historical Cases</a>
+    <a href="../index.html#briefs">Newsletter</a>
+    <a href="../index.html#pricing">Pricing</a>
+    <a href="../blog.html" class="active">Blog</a>
+    <a href="https://si.psiisp.com/login" class="nav-login">Login</a>
+    <button class="btn-primary" onclick="location.href='../index.html#pricing'">Get Started</button>
+  </div>
+</nav>
+
+<div class="page">
+
+<div class="breadcrumb"><a href="../blog.html">Blog</a> / Crypto &amp; DeFi</div>
+
+<article>
+  <div class="article-tags">
+  <span class="tag tag-crypto">⬡ Crypto</span>
+</div>
+
+  <h1>Bitcoin Fell Almost 12% on a Cryptography Warning. Here Is What Followed Earlier Security Scares.</h1>
+
+  <div class="article-byline">
+    <span>4 Dec 2026</span>
+    <span class="byline-dot"></span>
+    <span>5 min read</span>
+    <span class="byline-dot"></span>
+    <span>Signal Intelligence Research</span>
+  </div>
+
+  <p class="article-lead">Yes, bitcoin has sold off on fears about its own security before: in 2010 and 2013 real software flaws were fixed within hours, and in December 2024 a quantum computing announcement coincided with a brief dip before a new record. This week’s fall followed a US government warning on encryption rather than a demonstrated attack on bitcoin, and those earlier paths are history, not a forecast.</p>
+
+  <div class="snap-panel">
+    <div class="snap-panel-label">Signal Snapshot</div>
+    <div class="snap-grid">
+    <div><div class="snap-item-label">Bitcoin fall in 24 hours, 3 Dec (CoinMarketCap)</div><div class="snap-item-val accent">−11.8%</div></div>
+    <div><div class="snap-item-label">Intraday low, 3 Dec (CoinMarketCap)</div><div class="snap-item-val">$50,903</div></div>
+    <div><div class="snap-item-label">Long positions liquidated, 24h (CoinGlass via The Block)</div><div class="snap-item-val amber">$1.9bn</div></div>
+  </div>
+</div>
+  </div>
+
+  <div class="article-body">
+  <p>On Wednesday 2 December the US National Security Agency published an advisory urging national security systems to move to post-quantum cryptography “immediately”, saying frontier AI companies had disclosed recent discoveries to the US government. A joint statement the same day from the NSA, the Cybersecurity and Infrastructure Security Agency (CISA) and the Office of the National Cyber Director said these “do not present an immediate and widespread threat” to cryptography, as The Register reported. The advisory did not name bitcoin. Within a day bitcoin had fallen sharply, and readers are asking an obvious question: has a security scare hit bitcoin before, and what came next?</p>
+<h2>What is happening now</h2>
+<p>CoinMarketCap recorded bitcoin down 11.8% in 24 hours on 3 December, at $52,502, after an intraday low of $50,903. The Block, measuring over a slightly different window, put the fall at about 15%. Ether, Solana and XRP fell between 9% and 13%, and the total crypto market value dropped 8.5% to $1.88 trillion. CoinGlass data cited by The Block showed at least $2 billion of derivatives positions liquidated, $1.9 billion of them bets on rising prices, across more than 247,000 traders.</p>
+<p>The worry centres on the elliptic-curve signatures that protect bitcoin ownership. CoinMarketCap notes that the advisory “revived concern about the network’s reliance on elliptic-curve cryptography”. Analysts at Bernstein, quoted by The Block, said no quantum computer able to break those signatures exists today, but argued that bitcoin’s price “has become a prediction market” on whether a post-quantum upgrade is put in place. Cloudflare brought its own post-quantum deadline forward to the end of 2027 from 2029. Not every flow pointed one way: US spot bitcoin ETFs took in $190.2 million on Wednesday, their first net inflow since 16 November, according to SoSoValue data cited by CoinMarketCap, even as the CMC Fear and Greed Index fell to 7.</p>
+<h2>Precedent one: the value overflow bug, August 2010</h2>
+<p>The most serious flaw in bitcoin’s history was real, not theoretical. On 15 August 2010, block 74638 contained a transaction that created more than 184 billion bitcoins out of nothing, exploiting an overflow in the software’s arithmetic, according to the Bitcoin Wiki’s record of the incident (CVE-2010-5139). A corrected client was published within five hours of the discovery. It added a rule that rejected such transactions, and the corrected chain overtook the faulty one at block 74691, after which every node followed it. The market was tiny then, so price data from the episode says little; what it shows is how the network has handled a live flaw: find it, patch it, and let the honest chain win.</p>
+<h2>Precedent two: the chain split of March 2013</h2>
+<p>On the night of 11 March 2013, a database difference between versions 0.7 and 0.8 of the bitcoin software split the blockchain in two. Bitcoin Magazine reported that exchanges and payment firms including Mt. Gox and BitPay paused deposits, and that one payment processor, OKPay, suffered a $10,000 double spend. Developers asked miners to return to version 0.7; the abandoned branch lasted 24 blocks, roughly six hours, before both chains converged.</p>
+<p>The price reaction was sharp and short. Princeton’s Center for Information Technology Policy wrote that the price “dropped by 25% during the incident but recovered immediately to almost its previous value”. Bitcoin Magazine, writing at the time, put bitcoin at $44 to $46, down from $48 the day before. In that case the scare passed as soon as the fix was visibly working.</p>
+<h2>Precedent three: Google’s Willow chip, December 2024</h2>
+<p>The closest parallel is a quantum scare rather than a bug. Google announced its Willow quantum chip on 9 December 2024. Euronews reported that bitcoin, which had passed $103,000 on 5 December, fell below $96,000 in early trading on 11 December, and linked the drop to the announcement. The Block, in contrast, attributed the dip to excess leverage around $100,000 and quoted Bernstein’s view that a practical quantum threat “seems to remain decades away”, noting that Willow had 105 qubits against the millions thought necessary. Five days later, on 16 December 2024, bitcoin set a then record of $107,822, Fortune reported.</p>
+<h2>What was similar, and what was different</h2>
+<p><strong>Similar:</strong> in each case the fear was about the integrity of bitcoin itself rather than about an exchange or a lender, and in each case the first market move was fast. In 2010 and 2013 the answer came from software changes that the network adopted within hours, and in 2024 the selling faded within days.</p>
+<p><strong>Different:</strong> the 2010 and 2013 events were concrete bugs with an obvious fix. A move to post-quantum signatures is a different kind of task: it would need agreement across the network on new signature types and would leave holders to move their coins, a process that cannot be done overnight. The 2026 warning also comes from government agencies rather than a single company, and it lands in a market already under pressure, with traders also watching the Federal Reserve’s 9 December decision. And unlike December 2024, the trigger this time refers to discoveries that have not been published in detail, which makes the risk harder for anyone outside to judge.</p>
+<p>Three episodes are also a very small sample, and the 2010 market was too small to say much about prices. They describe how past scares unfolded, not how this one will.</p>
+<h2>What to watch</h2>
+<ul>
+<li><strong>Official detail:</strong> whether the agencies or the companies involved publish more about the discoveries, and whether they say anything about elliptic-curve signatures specifically.</li>
+<li><strong>Bitcoin’s own response:</strong> any concrete proposal from bitcoin developers for post-quantum signatures, and how quickly it gains support.</li>
+<li><strong>Old coins moving:</strong> blockchain watchers reported long-dormant early coins moving on 3 December; further moves would show how holders are reacting.</li>
+<li><strong>ETF flows and leverage:</strong> whether Wednesday’s inflow, the first since 16 November, marks a change, and whether liquidations ease.</li>
+<li><strong>The 9 December Federal Reserve decision:</strong> the rate backdrop is moving at the same time as the security story.</li>
+</ul>
+<p>None of this says where bitcoin goes next. It shows that security scares have hit bitcoin before, that the earlier ones were resolved quickly, and that this one raises a harder technical question than any of them.</p>
+</div>
+<div class="article-sources" style="margin:28px 0 0;font-size:12px;color:var(--text3);line-height:1.6;"><div style="color:var(--text2);margin-bottom:4px;">Sources</div><ul style="padding-left:18px;"><li><a href="https://www.theregister.com/security/2026/12/02/nsa-pushes-post-quantum-cryptography-but-quantum-computers-not-the-cause/5314095" rel="noopener" style="text-decoration:underline;">NSA pushes post-quantum cryptography, but quantum computers not the cause, The Register</a></li><li><a href="https://theblock.co/news/markets/2026-12-03-bitcoin-plunges-15-amid-renewed-cryptography-warnings-as-liquidations-top-2-billion-449627" rel="noopener" style="text-decoration:underline;">Bitcoin plunges 15% amid renewed cryptography warnings as liquidations top $2 billion, The Block</a></li><li><a href="https://coinmarketcap.com/academy/article/crypto-news-today-dec-3-2026" rel="noopener" style="text-decoration:underline;">Crypto News Today: Bitcoin Crashes 12% on Quantum Fears, CoinMarketCap</a></li><li><a href="https://en.bitcoin.it/wiki/CVE-2010-5139" rel="noopener" style="text-decoration:underline;">Value overflow incident (CVE-2010-5139), Bitcoin Wiki</a></li><li><a href="https://bitcoinmagazine.com/3668/bitcoin-network-shaken-by-blockchain-fork/" rel="noopener" style="text-decoration:underline;">Bitcoin network shaken by blockchain fork, Bitcoin Magazine</a></li><li><a href="https://blog.citp.princeton.edu/2015/07/28/analyzing-the-2013-bitcoin-fork-centralized-decision-making-saved-the-day/" rel="noopener" style="text-decoration:underline;">Analyzing the 2013 Bitcoin fork: centralized decision-making saved the day, Princeton CITP</a></li><li><a href="https://www.euronews.com/business/2024/12/11/bitcoin-may-sustain-momentum-in-2025-despite-googles-quantum-chip-concerns" rel="noopener" style="text-decoration:underline;">Bitcoin may sustain momentum in 2025 despite Google’s quantum chip concerns, Euronews</a></li><li><a href="https://www.theblock.co/news/ecosystems/2024-12-10-quantum-threat-to-bitcoin-still-seems-decades-away-bernstein-330096" rel="noopener" style="text-decoration:underline;">Bernstein says quantum threat to Bitcoin seems ‘decades away’, The Block</a></li><li><a href="https://fortune.com/crypto/2024/12/16/bitcoin-trump-all-time-high-crypto-reserve/" rel="noopener" style="text-decoration:underline;">Bitcoin hits new all-time high, Fortune</a></li></ul></div>
+<div class="article-disclaimer">Signal Intelligence is an information service. Nothing published constitutes financial, investment, or trading advice. All signals, scores, and historical comparisons are for informational purposes only. Past precedents do not guarantee future outcomes.</div>
+
+  <div class="closing-cta">
+    <div class="closing-cta-title">See where your watchlist sits historically.</div>
+    <div class="closing-cta-sub">Professional unlocks full HPI analysis across all 231+ tracked entities — every domain, every precedent, every maturity window.</div>
+    <div class="closing-cta-actions">
+      <a href="../index.html#pricing" class="btn btn-amber">Unlock HPI Analysis</a>
+      <a href="../historical-cases.html" class="btn">View Historical Cases</a>
+    </div>
+  </div>
+
+  <div class="related-label">Related Reading</div>
+  <div class="related-grid">
+  <a href="bitcoin-eight-week-losing-streak-past-streaks.html" class="related-card"><div class="related-card-tag">Crypto &amp; DeFi</div><div class="related-card-title">Bitcoin Has Fallen for Eight Straight Weeks. Here Is What Followed the Last Long Losing Streaks.</div><div class="related-card-link">Read →</div></a>
+  <a href="bitcoin-etf-outflows-past-waves.html" class="related-card"><div class="related-card-tag">Crypto &amp; DeFi</div><div class="related-card-title">Bitcoin ETFs Have Lost $2.35bn in November. Here Is What Followed Earlier Outflow Waves.</div><div class="related-card-link">Read →</div></a>
+  <a href="ether-two-thirds-below-record-past-falls.html" class="related-card"><div class="related-card-tag">Crypto &amp; DeFi</div><div class="related-card-title">Ether Is Two-Thirds Below Its Record. It Has Fallen Further Twice Before.</div><div class="related-card-link">Read →</div></a>
+  <a href="us-bitcoin-reserve-bill-government-sales-precedents.html" class="related-card"><div class="related-card-tag">Crypto &amp; DeFi</div><div class="related-card-title">A US Bill Would Lock Away Federal Bitcoin for 20 Years. Here Is What Followed Earlier Government Sales.</div><div class="related-card-link">Read →</div></a>
+</div>
+
+</article>
+
+</div>
+
+<footer>
+  <div class="footer-logo">Signal<span>.</span>Intelligence</div>
+  <div>
+    <a href="../terms.html" class="footer-link">Terms</a>
+    <a href="../privacy.html" class="footer-link">Privacy</a>
+    <a href="../disclaimer.html" class="footer-link">Disclaimer</a>
+    <a href="../contact.html" class="footer-link">Contact</a>
+    <a href="../blog.html" class="footer-link">Blog</a>
+    <a href="https://opportunity-intelligence.lemonsqueezy.com/affiliates" class="footer-link" rel="noopener">Partners</a>
+  </div>
+  <div class="footer-disclaimer">Signal Intelligence is an information service. Nothing published constitutes financial, investment, or trading advice. All signals, scores, and historical comparisons are for informational purposes only. Past precedents do not guarantee future outcomes.</div>
+</footer>
+
+<script>window.goatcounter = {path: function(p) { return "/signal333" + p }}</script>
+<script data-goatcounter="https://oi-relay.psiisp.workers.dev/e" async src="/assets/site.js"></script>
+</body>
+</html>
