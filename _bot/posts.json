@@ -1,5 +1,56 @@
 [
  {
+  "slug": "discovery-loop-billion-seed-past-ai-mega-rounds",
+  "title": "Jeff Dean’s Discovery Loop Raised a $1.2 Billion Seed. Here Is What Followed Earlier Giant AI Starts.",
+  "category": "ai",
+  "filterBucket": "ai",
+  "tags": [
+   {
+    "label": "◈ AI & Startups",
+    "cls": "tag-ai"
+   }
+  ],
+  "excerpt": "Very large early rounds for AI labs led by well-known researchers have happened several times since 2023, and what followed ranged from Mistral’s €11.7 billion valuation just over two years after its seed to Inflection’s founders leaving for Microsoft nine months after a $1.3 billion raise. Discovery Loop, Jeff Dean’s new company, announced a $1.2 billion seed round on 2 December 2026; those earlier paths are history, not a forecast.",
+  "snapItems": [
+   {
+    "label": "Discovery Loop seed round, 2 Dec 2026 (TechCrunch)",
+    "val": "$1.2bn",
+    "cls": "accent"
+   },
+   {
+    "label": "Discovery Loop staff (TechCrunch)",
+    "val": "43",
+    "cls": ""
+   },
+   {
+    "label": "Thinking Machines seed, July 2025 (TechCrunch)",
+    "val": "$2bn",
+    "cls": "amber"
+   }
+  ],
+  "date": "2026-12-05",
+  "readtime": "6 min read",
+  "sources": [
+   "https://techcrunch.com/2026/12/02/jeff-deans-new-startup-discovery-loop-raises-whopping-1-2b-seed/",
+   "https://thenextweb.com/news/discovery-loop-1-2b-seed-jeff-dean-automate-research",
+   "https://www.techtimes.com/articles/332108/20261203/jeff-deans-discovery-loop-raises-over-1b-seed-self-reported-10x-ai-productivity-claim.htm",
+   "https://techcrunch.com/2023/06/13/frances-mistral-ai-blows-in-with-a-113m-seed-round-at-a-260m-valuation-to-take-on-openai",
+   "https://thenextweb.com/news/mistral-ai-secures-105m-europes-largest-ever-seed-round",
+   "https://mistral.ai/fr/news/mistral-ai-raises-1-7-b-to-accelerate-technological-progress-with-ai",
+   "https://www.bloomberg.com/news/articles/2025-09-09/asml-pumps-1-3-billion-into-mistral-in-boost-for-european-ai",
+   "https://www.bloomberg.com/news/articles/2023-06-29/inflection-ai-raises-1-3-billion-from-hoffman-gates-and-nvidia",
+   "https://techcrunch.com/2024/03/19/after-raising-1-3b-inflection-got-eaten-alive-by-its-biggest-investor-microsoft",
+   "https://www.bloomberg.com/news/articles/2024-03-21/microsoft-to-pay-inflection-ai-650-million-after-scooping-up-most-of-staff",
+   "https://techcrunch.com/2024/09/04/ilya-sutskevers-startup-safe-super-intelligence-raises-1b",
+   "https://techcrunch.com/2025/04/12/openai-co-founder-ilya-sutskevers-safe-superintelligence-reportedly-valued-at-32b",
+   "https://techcrunch.com/2025/07/03/ilya-sutskever-will-lead-safe-superintelligence-following-his-ceos-exit",
+   "https://techcrunch.com/2025/07/15/mira-muratis-thinking-machines-lab-is-worth-12b-in-seed-round/",
+   "https://eweek.com/news/thinking-machines-lab-tinker",
+   "https://techcrunch.com/2025/10/11/thinking-machines-lab-co-founder-andrew-tulloch-heads-to-meta/",
+   "https://www.hpcwire.com/aiwire/2026/01/27/the-thinking-machines-lab-saga-and-a-changing-ai-market/"
+  ]
+ },
+ {
   "slug": "bitcoin-quantum-cryptography-scare-past-security-scares",
   "title": "Bitcoin Fell Almost 12% on a Cryptography Warning. Here Is What Followed Earlier Security Scares.",
   "category": "crypto",
