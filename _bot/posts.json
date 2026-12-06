@@ -1,5 +1,54 @@
 [
  {
+  "slug": "cocoa-below-2024-record-1977-2011-peaks",
+  "title": "Cocoa Is More Than Half Below Its 2024 Record. Here Is What Followed the 1977 and 2011 Peaks.",
+  "category": "precedents",
+  "filterBucket": "precedents",
+  "tags": [
+   {
+    "label": "📊 Historical Precedents",
+    "cls": "tag-hpi"
+   }
+  ],
+  "excerpt": "Cocoa has fallen hard from a record before: after its July 1977 peak of $5,379 a tonne, new supply pushed prices below $1,600 and the nominal record stood until February 2024, while after the March 2011 high New York cocoa ended the year 30.5% lower. New York cocoa was $5,318 a tonne on 4 December, more than half below the record above $12,000 set in December 2024, with ample supplies after a large 2025/26 surplus and weak chocolate demand cited this time, so the precedents describe past paths rather than a forecast.",
+  "snapItems": [
+   {
+    "label": "NY record, Dec 2024 (Bloomberg)",
+    "val": "Above $12,000/t",
+    "cls": "accent"
+   },
+   {
+    "label": "NY cocoa, 4 Dec 2026 (Reuters)",
+    "val": "$5,318/t",
+    "cls": ""
+   },
+   {
+    "label": "ICE cocoa over 2011, after the March peak (Reuters)",
+    "val": "−30.5%",
+    "cls": "amber"
+   }
+  ],
+  "date": "2026-12-06",
+  "readtime": "4 min read",
+  "sources": [
+   "https://brecorder.com/news/40452033/london-cocoa-turns-lower-after-setting-six-week-high",
+   "https://www.brecorder.com/news/40448316/cocoa-futures-hit-four-month-lows",
+   "https://www.financialcontent.com/article/barchart-2026-2-17-cocoa-prices-sink-as-global-production-improves-and-demand-craters",
+   "https://tradingeconomics.com/commodity/cocoa",
+   "https://www.bloomberg.com/news/articles/2024-12-18/cocoa-soars-above-12-000-to-reach-fresh-record-on-supply-fears",
+   "https://news.bloomberglaw.com/esg/cocoa-hits-new-record-in-blow-to-chocolate-makers-and-consumers",
+   "https://www.spokesman.com/stories/2023/oct/23/cocoa-price-soars-to-highest-in-44-years/",
+   "https://www.marketscreener.com/news/latest/SOFTS-US-prices-for-chocolate-making-cocoa-hit-record-before-Valentine-s-Day-45907109",
+   "https://winton.com/longer-view/cocoas-bittersweet-bounty",
+   "https://fred.stlouisfed.org/data/PCOCOUSDA",
+   "https://www.bloomberg.com/news/articles/2017-03-22/cocoa-slump-threatening-top-producer-is-deja-vu-for-80s-traders",
+   "https://www.npr.org/2011/02/21/133865745/rising-cocoa-prices-may-leave-chocolate-fans-bitter",
+   "https://money.cnn.com/2011/01/24/markets/cocoa_ivory_coast/index.htm",
+   "https://cocoamarketnews.blogspot.com/2011/03/cocoa-advances-to-32-year-high-on.html",
+   "https://gulfnews.com/business/markets/cocoa-crashes-30-in-2011-sugar-falls-20-1.959419"
+  ]
+ },
+ {
   "slug": "discovery-loop-billion-seed-past-ai-mega-rounds",
   "title": "Jeff Dean’s Discovery Loop Raised a $1.2 Billion Seed. Here Is What Followed Earlier Giant AI Starts.",
   "category": "ai",
