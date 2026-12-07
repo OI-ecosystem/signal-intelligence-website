@@ -1,5 +1,49 @@
 [
  {
+  "slug": "snap-squirtle-record-card-sales-fall-2022-precedent",
+  "title": "A Pokémon Snap Squirtle Sold for $2.44 Million as Card Sales Fell 22.8%. The Hobby Saw the Same Split in 2022.",
+  "category": "pokemon",
+  "filterBucket": "pokemon",
+  "tags": [
+   {
+    "label": "🃏 Pokémon",
+    "cls": "tag-pokemon"
+   }
+  ],
+  "excerpt": "Yes, this has happened before: in August 2022 a 1952 Mickey Mantle card sold for a record $12.6 million while Card Ladder showed modern cards down about a fifth on the year, and that auction record stood for three years. In November 2026 a 1999 Pokémon Snap contest Squirtle sold for $2.44 million in the same month total card sales fell 22.8%, but the 2022 split describes what happened then, not what will happen now.",
+  "snapItems": [
+   {
+    "label": "Snap Squirtle CGC 9, Nov 2026",
+    "val": "$2.44M",
+    "cls": "accent"
+   },
+   {
+    "label": "PSA 6 Snap Squirtle, Aug 2026",
+    "val": "$555,100",
+    "cls": ""
+   },
+   {
+    "label": "Card sales, Nov vs Oct 2026",
+    "val": "−22.8%",
+    "cls": "amber"
+   }
+  ],
+  "date": "2026-12-07",
+  "readtime": "5 min read",
+  "sources": [
+   "https://polkastarter.com/blog/mario-stadium-best-photo-squirtle-cgc-9-2440000-goldin",
+   "https://icv2.com/articles/news/view/63988/rare-pokemon-tcg-magic-the-gathering-cards-sell-eye-popping-numbers",
+   "https://wisevoter.com/world/us/2026/12/03/rare-1999-squirtle-pokemon-card-sells-2-44-million",
+   "https://www.comicsbeat.com/goldins-summer-tcg-auction-generates-18-million-plus-in-total-sales/",
+   "https://www.si.com/collectibles/card-sales-dropped-22-8-from-october-to-november",
+   "https://www.npr.org/2022/08/28/1119849460/mickey-mantle-baseball-card-sales-record-sports-memorabilia",
+   "https://www.beckett.com/news/t206-honus-wagner-sells-for-record-7-25-million/",
+   "https://sportscollectorsdigest.com/news/sports-card-market-values-vintage-cards-modern-pwcc-card-ladder",
+   "https://www.si.com/collectibles/logan-paul-s-pikachu-illustrator-sets-new-all-time-trading-card-sales-record",
+   "https://www.si.com/collectibles/t206-honus-wagner-once-owned-by-ex-player-garagiola-sells-for-millions-again"
+  ]
+ },
+ {
   "slug": "cocoa-below-2024-record-1977-2011-peaks",
   "title": "Cocoa Is More Than Half Below Its 2024 Record. Here Is What Followed the 1977 and 2011 Peaks.",
   "category": "precedents",
