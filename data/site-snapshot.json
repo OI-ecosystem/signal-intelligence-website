@@ -1,17 +1,17 @@
 {
   "_about": "Written hourly by export_site_snapshot.py on the platform server. Totals only. Cumulative keys (signals, raw_events, cia_observations, score_readings) never decrease. Do not edit by hand.",
   "live": true,
-  "as_of": "2026-12-07T06:02:22Z",
+  "as_of": "2026-12-07T07:03:46Z",
   "max_age_hours": 24,
   "entities": 7849,
-  "signals": 471830,
-  "raw_events": 468849,
+  "signals": 471932,
+  "raw_events": 468951,
   "sources": 46,
   "opportunities": 2270,
   "active_jobs": null,
-  "cia_observations": 458557,
+  "cia_observations": 458659,
   "precedents": null,
-  "score_readings": 24171498,
+  "score_readings": 24180578,
   "collectors_active": 40,
-  "last_cycle_at": "2026-12-07T05:54:57Z"
+  "last_cycle_at": "2026-12-07T06:55:09Z"
 }
