@@ -1,5 +1,49 @@
 [
  {
+  "slug": "bitcoin-rebound-from-crash-low-2020-2022-precedents",
+  "title": "Bitcoin Bounced 19% From Its Lowest Level Since January 2024. Here Is What Followed the 2020 and 2022 Rebounds.",
+  "category": "crypto",
+  "filterBucket": "crypto",
+  "tags": [
+   {
+    "label": "⬡ Crypto",
+    "cls": "tag-crypto"
+   }
+  ],
+  "excerpt": "Yes, bitcoin has bounced hard from a crash low before: in March 2020 it recovered most of a one-day fall within hours and passed its old record that December, while in June 2022 a rally from under $18,000 to above $25,000 faded and a lower low followed in November. This week bitcoin rose as much as 19.4% from a weekend low of about $40,800, and those earlier paths are history, not a forecast.",
+  "snapItems": [
+   {
+    "label": "Weekend low, 5 Dec (TradingView via Cointelegraph)",
+    "val": "$40,800",
+    "cls": "accent"
+   },
+   {
+    "label": "Rebound from the low by Monday (Cointelegraph)",
+    "val": "+19.4%",
+    "cls": ""
+   },
+   {
+    "label": "Below Oct 2025 record at the low (Cointelegraph)",
+    "val": "−68%",
+    "cls": "amber"
+   }
+  ],
+  "date": "2026-12-08",
+  "readtime": "4 min read",
+  "sources": [
+   "https://cryptonews.net/news/bitcoin/33860999/",
+   "https://cryptoticker.io/en/crypto-market-december-7-2026/",
+   "https://www.kucoin.com/news/articles/crypto-daily-market-report-december-7-2026",
+   "https://forklog.com/en/bitcoin-pares-losses-after-anthropic-openai-cryptography-statement/",
+   "https://www.investmentnews.com/bitcoin-drops-50-epic-two-day-tumble-189982",
+   "https://decrypt.co/61200/bitcoin-black-thursday-one-year-later",
+   "https://www.coindesk.com/markets/2020/12/16/first-mover-stimulus-tests-bitcoin-in-real-time-and-it-passes-20k/",
+   "https://www.kitco.com/news/article/2022-06-18/crypto-weekend-meltdown-bitcoin-price-touches-17k-ethereum-below-900",
+   "https://www.cnbc.com/2022/08/15/bitcoin-tops-25000-for-the-first-time-since-june-before-slipping.html",
+   "https://www.kitco.com/news/article/2022-11-21/fear-takes-over-crypto-market-btc-dips-multi-year-low-15480"
+  ]
+ },
+ {
   "slug": "snap-squirtle-record-card-sales-fall-2022-precedent",
   "title": "A Pokémon Snap Squirtle Sold for $2.44 Million as Card Sales Fell 22.8%. The Hobby Saw the Same Split in 2022.",
   "category": "pokemon",

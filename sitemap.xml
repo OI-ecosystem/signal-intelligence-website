@@ -7,7 +7,7 @@
   </url>
   <url>
     <loc>https://signal333.com/blog.html</loc>
-    <lastmod>2026-12-07</lastmod>
+    <lastmod>2026-12-08</lastmod>
     <changefreq>daily</changefreq>
     <priority>0.9</priority>
   </url>
@@ -17,19 +17,14 @@
     <priority>0.6</priority>
   </url>
   <url>
-    <loc>https://signal333.com/lenses.html</loc>
+    <loc>https://signal333.com/historical-validation-framework.html</loc>
     <changefreq>monthly</changefreq>
     <priority>0.6</priority>
   </url>
   <url>
-    <loc>https://signal333.com/demo.html</loc>
-    <changefreq>weekly</changefreq>
-    <priority>0.7</priority>
-  </url>
-  <url>
-    <loc>https://signal333.com/enquiries.html</loc>
+    <loc>https://signal333.com/lenses.html</loc>
     <changefreq>monthly</changefreq>
-    <priority>0.5</priority>
+    <priority>0.6</priority>
   </url>
   <url>
     <loc>https://signal333.com/genesis.html</loc>
@@ -55,6 +50,12 @@
     <loc>https://signal333.com/disclaimer.html</loc>
     <changefreq>monthly</changefreq>
     <priority>0.6</priority>
+  </url>
+  <url>
+    <loc>https://signal333.com/blog_articles/bitcoin-rebound-from-crash-low-2020-2022-precedents.html</loc>
+    <lastmod>2026-12-08</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.7</priority>
   </url>
   <url>
     <loc>https://signal333.com/blog_articles/snap-squirtle-record-card-sales-fall-2022-precedent.html</loc>
