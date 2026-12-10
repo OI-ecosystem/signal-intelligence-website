@@ -1,5 +1,50 @@
 [
  {
+  "slug": "sealed-1st-edition-box-record-2021-precedent",
+  "title": "A Sealed 1st Edition Pokémon Box Sold for $1.17 Million. Here Is What Followed the 2021 Box Records.",
+  "category": "pokemon",
+  "filterBucket": "pokemon",
+  "tags": [
+   {
+    "label": "🃏 Pokémon",
+    "cls": "tag-pokemon"
+   }
+  ],
+  "excerpt": "Yes, sealed 1st Edition boxes have set records in a rush before: in 2020 and 2021 the record climbed from $198,000 to $432,000, then in September 2022 a box sold for $192,000, less than half that peak, and the $432,000 record stood into 2026. On 29 November 2026 a sealed 1999 1st Edition Base Set box sold for $1,171,200 at Goldin, the second record in ten weeks, but the 2021 path describes what happened then, not what will happen now.",
+  "snapItems": [
+   {
+    "label": "Record sealed box, Goldin, 29 Nov 2026",
+    "val": "$1,171,200",
+    "cls": "accent"
+   },
+   {
+    "label": "Previous record, Heritage, 18 Sep 2026",
+    "val": "$750,000",
+    "cls": ""
+   },
+   {
+    "label": "Same box type, PWCC, 23 Sep 2022",
+    "val": "$192,000",
+    "cls": "amber"
+   }
+  ],
+  "date": "2026-12-10",
+  "readtime": "4 min read",
+  "sources": [
+   "https://cardlines.com/sealed-1st-edition-pokemon-base-set-booster-box-sells-for-record-1-17-million/",
+   "https://icv2.com/articles/news/view/63988/rare-pokemon-tcg-magic-the-gathering-cards-sell-eye-popping-numbers",
+   "https://polkastarter.com/blog/pokemon-base-set-box-750000-heritage",
+   "https://polkastarter.com/blog/most-expensive-pokemon-booster-boxes",
+   "https://bleedingcool.com/games/heritage-auctions-off-sealed-pokemon-base-set-box-for-record-price",
+   "https://comics.ha.com/heritage-auctions-press-releases-and-news/sealed-pokemon-base-set-booster-box-sells-for-record-408-000-at-heritage-auctions.s?releaseId=4076",
+   "https://www.cllct.com/sports-collectibles/sports-cards/packs-in-logan-paul-1st-edition-pokemon-break-sell-for-combined-1-38-million",
+   "https://kotaku.com/logan-paul-spends-3-5-million-on-pokemon-cards-that-ar-1848307244",
+   "https://www.cgmagonline.com/news/logan-paul-fake-pokemon-cards-2022",
+   "https://www.fanaticscollect.com/premier/236d9e7a-6f25-11ed-9bc8-0a58a9feac02",
+   "https://comics.ha.com/heritage-auctions-press-releases-and-news/sealed-first-edition-pokemon-booster-box-leads-heritage-trading-card-games-auction-above-2-million.s?releaseId=4637"
+  ]
+ },
+ {
   "slug": "bitcoin-rebound-from-crash-low-2020-2022-precedents",
   "title": "Bitcoin Bounced 19% From Its Lowest Level Since January 2024. Here Is What Followed the 2020 and 2022 Rebounds.",
   "category": "crypto",
