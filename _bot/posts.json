@@ -1,5 +1,54 @@
 [
  {
+  "slug": "bitcoin-fed-rate-rise-2018-2022-precedents",
+  "title": "The Fed Raised Rates Again With Bitcoin Below $50,000. Here Is What Followed the 2018 and 2022 Rate Rises.",
+  "category": "crypto",
+  "filterBucket": "crypto",
+  "tags": [
+   {
+    "label": "⬡ Crypto",
+    "cls": "tag-crypto"
+   }
+  ],
+  "excerpt": "Yes, the Fed has kept raising rates while bitcoin was deep in a fall before: in December 2018 its last rise came four days after bitcoin’s bear-market low of $3,122, and by late June 2019 bitcoin had reached $13,880, while in 2022 bitcoin fell through the rises to $15,480 in November, months before the Fed finished. This week the Fed lifted its range to 4% to 4.25%, and those earlier paths are history, not a forecast.",
+  "snapItems": [
+   {
+    "label": "Fed target range after 9 Dec (The Block)",
+    "val": "4%–4.25%",
+    "cls": "accent"
+   },
+   {
+    "label": "Bitcoin on 10 Dec (The Motley Fool)",
+    "val": "$47,337",
+    "cls": ""
+   },
+   {
+    "label": "Bitcoin since 1 Jan, 9 Dec (Cointelegraph)",
+    "val": "−43%",
+    "cls": "amber"
+   }
+  ],
+  "date": "2026-12-11",
+  "readtime": "5 min read",
+  "sources": [
+   "https://theblock.co/news/markets/2026-12-09-bitcoin-ether-walk-back-gains-fed-raises-rates-despite-trump-demands-cuts-452807",
+   "https://cointelegraph.com/news/fed-raises-interest-rates-25-basis-points-crypto-investors-eye-2027-outlook",
+   "https://www.fool.com/coverage/stock-market-today/2026/12/10/crypto-market-today-dec-10-bitcoin-falls-back-below-usd50-000-as-sticky-inflation-and-quantum-computing-fears-rattle-crypto/",
+   "https://tradingeconomics.com/united-states/interest-rate/news/584300",
+   "https://stockanalysis.com/news/fed-holds-rates-steady-oct-2026/",
+   "https://www.opb.org/article/2026/09/16/federal-reserve-hikes-key-rate-for-1st-time-in-3-years-defying-trump-demands-for-a-cut/",
+   "https://www.pbs.org/newshour/economy/stocks-dive-to-15-month-low-after-fed-raises-rates-again",
+   "https://www.coindesk.com/down-more-than-70-in-2018-bitcoin-closes-its-worst-year-on-record",
+   "https://www.coindesk.com/a-year-after-bottoming-out-at-3100-bitcoin-is-up-127/",
+   "https://www.cbsnews.com/news/fed-interest-rate-hike-federal-reserve-keeps-interest-rates-steady-amid-global-slowdown-today-2019-01-30/",
+   "https://www.coindesk.com/markets/2022/03/16/fed-raises-benchmark-interest-rate-by-25-basis-points",
+   "https://www.nbcnewyork.com/news/business/money-report/fed-hikes-its-benchmark-interest-rate-by-three-quarters-of-a-point-the-biggest-increase-since-1994/",
+   "https://www.theblock.co/post/197109/bitcoin-plunged-65-in-2022-as-terra-ftx-went-up-in-flames",
+   "https://www.kitco.com/news/article/2022-11-21/fear-takes-over-crypto-market-btc-dips-multi-year-low-15480",
+   "https://www.theblock.co/news/markets/2023-07-26-bitcoins-price-rises-slightly-after-fed-hikes-rates-as-expected-241516"
+  ]
+ },
+ {
   "slug": "sealed-1st-edition-box-record-2021-precedent",
   "title": "A Sealed 1st Edition Pokémon Box Sold for $1.17 Million. Here Is What Followed the 2021 Box Records.",
   "category": "pokemon",
