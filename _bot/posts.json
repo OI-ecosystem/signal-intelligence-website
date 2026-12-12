@@ -1,5 +1,49 @@
 [
  {
+  "slug": "nyt-grok-model-destruction-past-deletion-orders",
+  "title": "The New York Times Wants Grok’s Models Destroyed. Regulators Have Ordered AI Deletions Before.",
+  "category": "ai",
+  "filterBucket": "ai",
+  "tags": [
+   {
+    "label": "◈ AI & Startups",
+    "cls": "tag-ai"
+   }
+  ],
+  "excerpt": "Yes, deletion orders for AI have happened before, though we found none in a copyright case: US regulators made two companies destroy algorithms built on improperly obtained data in 2021 and 2022, while Anthropic’s $1.5 billion settlement with authors ended with pirated book files destroyed and no model deleted. The New York Times is now asking a court to order the destruction of every Grok model and training set that contains its articles; those earlier cases are history, not a forecast.",
+  "snapItems": [
+   {
+    "label": "Registered works the Times says it owns (JURIST)",
+    "val": "10m+",
+    "cls": "accent"
+   },
+   {
+    "label": "Statutory damages sought per work, if wilful (JURIST)",
+    "val": "Up to $150,000",
+    "cls": ""
+   },
+   {
+    "label": "Anthropic authors’ settlement, approved 20 Jul 2026 (TechCrunch)",
+    "val": "$1.5bn",
+    "cls": "amber"
+   }
+  ],
+  "date": "2026-12-12",
+  "readtime": "5 min read",
+  "sources": [
+   "https://thenextweb.com/news/nyt-sues-spacexsi-grok-ai-training",
+   "https://www.jurist.org/news/2026/12/new-york-times-sues-spacex-over-alleged-ai-misuse-of-copyrighted-materials/",
+   "https://www.npr.org/2023/12/27/1221821750/new-york-times-sues-chatgpt-openai-microsoft-for-copyright-infringement",
+   "https://www.ftc.gov/news-events/press-releases/2021/05/ftc-finalizes-settlement-photo-app-developer-related-misuse",
+   "https://www.ftc.gov/news-events/news/press-releases/2022/03/ftc-takes-action-against-company-formerly-known-weight-watchers-illegally-collecting-kids-sensitive",
+   "https://www.lieffcabraser.com/2025/09/authors-secure-1-5-billion-settlement-in-landmark-ai-piracy-case/",
+   "https://techcrunch.com/2026/07/20/anthropics-landmark-1-5b-copyright-settlement-is-approved/",
+   "https://www.history.com/this-day-in-history/March-6/the-death-spiral-of-napster-begins",
+   "https://www.computerworld.com/article/1340890/judge-orders-napster-to-stay-down.html",
+   "https://money.cnn.com/2002/06/03/news/companies/napster_bankrupt/"
+  ]
+ },
+ {
   "slug": "bitcoin-fed-rate-rise-2018-2022-precedents",
   "title": "The Fed Raised Rates Again With Bitcoin Below $50,000. Here Is What Followed the 2018 and 2022 Rate Rises.",
   "category": "crypto",
