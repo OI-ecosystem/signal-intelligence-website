@@ -1,5 +1,49 @@
 [
  {
+  "slug": "us-natural-gas-seven-week-rise-2014-2022-precedents",
+  "title": "US Natural Gas Has Risen for Seven Straight Weeks. Here Is What Followed the 2014 and 2022 Spikes.",
+  "category": "precedents",
+  "filterBucket": "precedents",
+  "tags": [
+   {
+    "label": "📊 Historical Precedents",
+    "cls": "tag-hpi"
+   }
+  ],
+  "excerpt": "Yes, US gas has rallied hard into winter before, and in the two clearest recent cases much lower prices followed within about a year: after the 2014 polar vortex winter, 2015 averaged the lowest Henry Hub price since 1999, and after the August 2022 peak of $9.85, the 2023 average was 62% lower. Front-month US gas futures settled at $3.971 per million British thermal units on 11 December after a seventh straight weekly rise, but storage is above normal this time, unlike 2014, so the precedents describe past paths rather than a forecast.",
+  "snapItems": [
+   {
+    "label": "Henry Hub Jan futures, 11 Dec (ShareTrader)",
+    "val": "$3.971",
+    "cls": "accent"
+   },
+   {
+    "label": "Rise over seven weeks (Reuters)",
+    "val": "About 47%",
+    "cls": ""
+   },
+   {
+    "label": "Storage vs five-year average, 4 Dec (EIA via ShareTrader)",
+    "val": "+4.6%",
+    "cls": "amber"
+   }
+  ],
+  "date": "2026-12-13",
+  "readtime": "5 min read",
+  "sources": [
+   "https://www.csis.org/analysis/polar-vortex-propane-shortages-and-power-price-spikes-perfect-storm-or-signal-broader",
+   "https://sharetrader.com.au/news/2026-12-12-brent-falls-below-us85-and-metals-slide-after-fed-rate-hike-the-week-in-commodities",
+   "https://edgeconsultancykw.com/weekly-commodities-summary-12-december-2026/",
+   "https://www.brecorder.com/news/40453121/us-natgas-prices-hit-10-month-high-as-lng-flows-demand-rise",
+   "https://www.energyintel.com/000001a2-66b4-dca7-a7e6-ffbf82120000",
+   "https://www.eia.gov/outlooks/steo/pdf/steo_full.pdf",
+   "https://www.eia.gov/todayinenergy/detail.php?id=19551",
+   "https://www.eia.gov/todayinenergy/detail.php?id=24412",
+   "https://www.eia.gov/todayinenergy/detail.php?id=55119",
+   "https://www.eia.gov/todayinenergy/detail.php?id=61183"
+  ]
+ },
+ {
   "slug": "nyt-grok-model-destruction-past-deletion-orders",
   "title": "The New York Times Wants Grok’s Models Destroyed. Regulators Have Ordered AI Deletions Before.",
   "category": "ai",
