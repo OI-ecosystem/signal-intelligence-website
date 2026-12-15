@@ -1,5 +1,52 @@
 [
  {
+  "slug": "stablecoin-supply-shrink-2018-2022-precedents",
+  "title": "Stablecoins Have Shrunk by $22.5 Billion Since October. Here Is What Followed the 2018 and 2022 Contractions.",
+  "category": "crypto",
+  "filterBucket": "crypto",
+  "tags": [
+   {
+    "label": "⬡ Crypto",
+    "cls": "tag-crypto"
+   }
+  ],
+  "excerpt": "Yes, stablecoin supply has shrunk sharply twice before: in October 2018 Tether’s market value fell from $2.8 billion to under $1.8 billion and bitcoin reached its bear-market low of $3,122 about six weeks later, while in 2022 supply fell for about a year and a half and bitcoin bottomed a year before supply turned. This autumn the nine largest dollar stablecoins shed $22.5 billion, and those earlier paths are history, not a forecast.",
+  "snapItems": [
+   {
+    "label": "Nine largest stablecoins, 1 Oct–7 Dec (CoinMarketCap)",
+    "val": "−$22.5bn",
+    "cls": "accent"
+   },
+   {
+    "label": "USDT on Ethereum and Tron, 60 days to 23 Nov (CryptoSlate)",
+    "val": "−$8.1bn",
+    "cls": ""
+   },
+   {
+    "label": "Bitcoin on 14 Dec (CoinMarketCap)",
+    "val": "$46,751",
+    "cls": "amber"
+   }
+  ],
+  "date": "2026-12-15",
+  "readtime": "4 min read",
+  "sources": [
+   "https://coinmarketcap.com/academy/article/crypto-news-today-dec-14-2026",
+   "https://news.bgov.com/crypto/stablecoin-market-shrinks-most-since-terra-lunas-2022-crash",
+   "https://cryptobriefing.com/global-stablecoin-supply-drops-275-billion/",
+   "https://cryptoslate.com/bitcoins-recovery-faces-a-12-9-billion-liquidity-problem-as-tether-supply-continues-to-shrink/",
+   "https://ca.finance.yahoo.com/news/tethers-price-stabilized-stablecoins-supply-203045220.html",
+   "https://dev.coindesk.com/markets/2018/10/22/bitfinex-took-630-million-tether-out-of-circulation-after-drop-below-1",
+   "https://www.coindesk.com/bitcoin-price-may-report-yearly-loss-on-its-10th-birthday/",
+   "https://www.coindesk.com/a-year-after-bottoming-out-at-3100-bitcoin-is-up-127/",
+   "https://fortune.com/2022/05/23/tether-investors-10-billion-terrausd-ust-stablecoins-crypto-crash/",
+   "https://cryptoslate.com/stablecoin-supply-saw-the-largest-quarterly-contraction-in-history-in-q2/",
+   "https://www.theblock.co/post/243890/stablecoin-supply-continues-to-drop-despite-wider-adoption-signals",
+   "https://cryptonews.com/news/stablecoins-see-positive-supply-growth-for-first-time-in-more-than-a-year-glassnode-data/",
+   "https://www.kitco.com/news/article/2022-11-21/fear-takes-over-crypto-market-btc-dips-multi-year-low-15480"
+  ]
+ },
+ {
   "slug": "legendary-collection-charizard-500k-past-charizard-peaks",
   "title": "A PSA 10 Legendary Collection Charizard Sold for $500,200, Below October’s $600,000 Record. Here Is What Followed Earlier Charizard Peaks.",
   "category": "pokemon",
