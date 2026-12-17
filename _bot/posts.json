@@ -1,5 +1,48 @@
 [
  {
+  "slug": "platinum-below-january-record-2008-2011-peaks",
+  "title": "Platinum Is Less Than Half Its January Record. Here Is What Followed the 2008 and 2011 Peaks.",
+  "category": "precedents",
+  "filterBucket": "precedents",
+  "tags": [
+   {
+    "label": "📊 Historical Precedents",
+    "cls": "tag-hpi"
+   }
+  ],
+  "excerpt": "Yes: platinum fell from a record $2,275 an ounce in March 2008 to $1,010 by that September and was back to a higher annual average by 2010, while after its 2011 high it slid for five years to an average of $1,056 in 2015. Platinum is now about $1,305, less than half its January 2026 futures record of $2,878, and the World Platinum Investment Council expects this year's surplus to turn into a deficit in 2027, but these precedents describe past paths, not a forecast.",
+  "snapItems": [
+   {
+    "label": "Platinum futures record, 26 Jan 2026 (Trading Economics)",
+    "val": "$2,878",
+    "cls": "accent"
+   },
+   {
+    "label": "Platinum, 17 Dec 2026 (Trading Economics)",
+    "val": "$1,305",
+    "cls": ""
+   },
+   {
+    "label": "WPIC 2026 surplus forecast, Nov 2026",
+    "val": "468,000 oz",
+    "cls": "amber"
+   }
+  ],
+  "date": "2026-12-17",
+  "readtime": "5 min read",
+  "sources": [
+   "https://tradingeconomics.com/commodity/platinum",
+   "https://tradingeconomics.com/commodity/platinum/news/521782",
+   "https://tradingeconomics.com/commodity/platinum/news/608476",
+   "https://report.az/en/finance/platinum-surges-past-2-800-an-ounce-for-first-time",
+   "https://platinuminvestment.com/files/841343/WPIC_Platinum_Quarterly_Q3_2026.pdf",
+   "https://uk.fashionnetwork.com/news/Platinum-sets-record-high-2-279-25-dollars-per-ounce,490176.html",
+   "https://corpora.tika.apache.org/base/docs/govdocs1/866/866867.pdf",
+   "https://www.istmat.org/files/uploads/61050/mineral_commodity_summaries_2012.pdf",
+   "https://apps.usgs.gov/minerals-information-archives/mcs/mcs2017.pdf"
+  ]
+ },
+ {
   "slug": "ai-token-prices-fall-84-percent-coal-fibre-precedents",
   "title": "AI Token Prices Fell 84% This Year as Usage Soared. Coal in the 1860s and Fibre in 2001 Show What Cheaper Inputs Did Before.",
   "category": "ai",
