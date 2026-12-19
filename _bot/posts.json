@@ -1,5 +1,51 @@
 [
  {
+  "slug": "crypto-theft-record-10-billion-mt-gox-2022-precedents",
+  "title": "Crypto Theft Hit a Record $10 Billion in 2026. Here Is What Followed Mt. Gox in 2014 and the 2022 Record.",
+  "category": "crypto",
+  "filterBucket": "crypto",
+  "tags": [
+   {
+    "label": "⬡ Crypto",
+    "cls": "tag-crypto"
+   }
+  ],
+  "excerpt": "Yes, crypto has had record theft years before: after Mt. Gox lost 850,000 bitcoins in 2014, bitcoin ended that year 57.8% lower and Japan brought in exchange rules three years later, while after 2022’s then-record $3.8 billion, thefts more than halved in 2023 and bitcoin rose 155%. This year Chainalysis counts more than $10 billion stolen, and those earlier paths are history, not a forecast.",
+  "snapItems": [
+   {
+    "label": "Crypto stolen, Jan–early Dec 2026 (Chainalysis)",
+    "val": ">$10bn",
+    "cls": "accent"
+   },
+   {
+    "label": "Binance hack, 29 Oct 2026 (Chainalysis)",
+    "val": "$6.4bn",
+    "cls": ""
+   },
+   {
+    "label": "Previous record year, 2022 (Chainalysis)",
+    "val": "$3.8bn",
+    "cls": "amber"
+   }
+  ],
+  "date": "2026-12-19",
+  "readtime": "5 min read",
+  "sources": [
+   "https://therecord.media/crypto-thefts-hit-record-ten-billion",
+   "https://www.cryptotimes.io/2026/12/17/crypto-hacks-top-10b-in-2026-as-north-korea-takes-86-chainalysis/",
+   "https://coinmarketcap.com/academy/article/crypto-news-today-dec-18-2026",
+   "https://coinmarketcap.com/academy/article/crypto-news-today-dec-16-2026",
+   "https://techcrunch.com/2014/02/28/mt-gox-files-for-bankruptcy",
+   "https://www.ibtimes.co.uk/bitcoin-rates-plummet-58-2014-1481508",
+   "https://www.coindesk.com/japan-enacts-regulation-digital-currency-exchanges/",
+   "https://www.thestar.com.my/business/business-news/2017/09/29/cryptocurrency-exchanges-get-nod-to-operate-in-japan",
+   "https://www.bloomberg.com/news/articles/2023-02-01/crypto-thefts-soared-to-record-3-8-billion-last-year-on-north-korea-hacks",
+   "https://www.occrp.org/en/daily/18408-funds-stolen-from-2023-crypto-thefts-down-more-than-50-from-2022",
+   "https://www.kitco.com/news/article/2022-11-21/fear-takes-over-crypto-market-btc-dips-multi-year-low-15480",
+   "https://crypto.news/coingecko-bitcoin-grew-by-155-in-2023-due-to-etf-optimism/"
+  ]
+ },
+ {
   "slug": "gold-star-espeon-1-95m-2021-boom-precedent",
   "title": "A Gold Star Espeon Sold for $1.95 Million. Gold Star Prices Fell Back After the 2021 Boom.",
   "category": "pokemon",
