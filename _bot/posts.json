@@ -1,5 +1,48 @@
 [
  {
+  "slug": "states-sue-ai-labs-tobacco-microsoft-precedents",
+  "title": "Four States Are Suing AI Labs to Halt High-Risk Models. Tobacco and Microsoft Show How State-Led Cases Have Ended Before.",
+  "category": "ai",
+  "filterBucket": "ai",
+  "tags": [
+   {
+    "label": "◈ AI & Startups",
+    "cls": "tag-ai"
+   }
+  ],
+  "excerpt": "Yes, groups of states have taken on powerful industries before, with very different endings: the tobacco suits that began with Mississippi in 1994 ended in a $206 billion settlement in 1998, while a court-ordered break-up of Microsoft was reversed on appeal in 2001. Four states are now asking a federal court to halt the training and release of high-risk AI until it is independently verified as safe; those earlier cases are history, not a forecast.",
+  "snapItems": [
+   {
+    "label": "States suing, Rhode Island federal court, 16 Dec 2026 (RI AG)",
+    "val": "4",
+    "cls": "accent"
+   },
+   {
+    "label": "Minimum compute share the states want for safety research (RI AG)",
+    "val": "10%",
+    "cls": ""
+   },
+   {
+    "label": "Tobacco settlement with 46 states, Nov 1998 (CNN Money)",
+    "val": "$206bn",
+    "cls": "amber"
+   }
+  ],
+  "date": "2026-12-20",
+  "readtime": "5 min read",
+  "sources": [
+   "https://riag.ri.gov/press-releases/attorney-general-neronha-bipartisan-coalition-sue-ai-companies-seeking-independent",
+   "https://thedailyrecord.com/2026/12/16/four-states-sue-american-chinese-ai-companies-safety-oversight/",
+   "https://turnto10.com/news/nation-world/democratic-republican-attorneys-general-sue-ai-companies-to-stop-new-model-development-rhode-island-new-mexico-kentucky-new-hampshire-anthropic-openai-microsoft-rrt",
+   "https://www.pbs.org/wgbh/pages/frontline/shows/settlement/timelines/medicaid.html",
+   "https://money.cnn.com/1998/11/20/companies/tobacco_deal/",
+   "https://naag.org/our-work/naag-center-for-tobacco-and-public-health/the-master-settlement-agreement/",
+   "https://money.cnn.com/2001/06/28/news/microsoft_chronology/",
+   "https://www.pbs.org/newshour/politics/law-july-dec02-microsoft_11-01",
+   "https://www.npr.org/2021/11/09/1054000996/oklahoma-supreme-court-465-million-opioid-ruling"
+  ]
+ },
+ {
   "slug": "crypto-theft-record-10-billion-mt-gox-2022-precedents",
   "title": "Crypto Theft Hit a Record $10 Billion in 2026. Here Is What Followed Mt. Gox in 2014 and the 2022 Record.",
   "category": "crypto",
