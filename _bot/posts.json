@@ -1,5 +1,58 @@
 [
  {
+  "slug": "dram-spot-prices-fall-contracts-rise-2018-2021-precedents",
+  "title": "Memory Chip Spot Prices Are Falling While Contracts Still Rise. Here Is What Followed in 2018 and 2021.",
+  "category": "precedents",
+  "filterBucket": "precedents",
+  "tags": [
+   {
+    "label": "📊 Historical Precedents",
+    "cls": "tag-hpi"
+   }
+  ],
+  "excerpt": "Yes, this split has happened before: in both 2018 and 2021 memory chip spot prices turned down months before contract prices, and contract prices then fell for more than a year. DDR5 spot prices are down 14.6% since the end of October while contracts are still edging up, but spot is still above contract this time and forecasters disagree on when the turn comes, so the precedents describe past paths, not a forecast.",
+  "snapItems": [
+   {
+    "label": "16Gb DDR5 spot, 16 Dec vs end Oct (TrendForce via The Elec)",
+    "val": "-14.6%",
+    "cls": "accent"
+   },
+   {
+    "label": "DDR4 8Gb contract price, Nov vs Oct (DRAMeXchange via RAMCharts)",
+    "val": "+1.8%",
+    "cls": ""
+   },
+   {
+    "label": "Forecast PC DRAM contract rise, Q4 2026 (TrendForce)",
+    "val": "13–18%",
+    "cls": "amber"
+   }
+  ],
+  "date": "2026-12-21",
+  "readtime": "5 min read",
+  "sources": [
+   "https://www.thelec.net/news/articleView.html?idxno=16546",
+   "https://www.trendforce.com/price/dram/dram_spot",
+   "https://ramcharts.com/news/dram-contract-prices-up-1-8-percent-november-2026/",
+   "https://www.notebookcheck.net/DDR5-RAM-stays-near-440-as-TrendForce-sees-2028-drop.1470130.0.html",
+   "https://www.trendforce.com/presscenter/news/20261111-13303.html",
+   "https://www.trendforce.com/presscenter/news/20261127-13327.html",
+   "https://en.sedaily.com/business/2026/12/21/memory-peak-still-far-off-as-2027-dram-price-outlook-raised",
+   "https://www.sec.gov/Archives/edgar/data/0000723125/000072312526000042/a2027q1ex991-pressrelease.htm",
+   "https://www.sec.gov/Archives/edgar/data/0000723125/000072312526000044/mu-20261203.htm",
+   "https://whbl.com/2026/12/18/micron-shares-slide-as-export-curbs-weak-china-demand-cloud-outlook/",
+   "https://www.trendforce.com/presscenter/news/20181105-10065.html",
+   "https://trendforce.com/presscenter/news/20190225-10106.html",
+   "https://www.trendforce.com/presscenter/news/20190305-10109.html",
+   "https://www.trendforce.com/presscenter/news/20190926-10189.html",
+   "https://www.trendforce.com/presscenter/news/20200218-10224.html",
+   "https://www.trendforce.com/presscenter/news/20210810-10890.html",
+   "https://www.trendforce.com/presscenter/news/20230302-11588.html",
+   "https://www.trendforce.com/news/2023/12/26/news-improvement-in-memory-inventory-leads-to-first-price-increase-in-two-and-a-half-years/",
+   "https://trendforce.com/presscenter/news/20240119-12005.html"
+  ]
+ },
+ {
   "slug": "states-sue-ai-labs-tobacco-microsoft-precedents",
   "title": "Four States Are Suing AI Labs to Halt High-Risk Models. Tobacco and Microsoft Show How State-Led Cases Have Ended Before.",
   "category": "ai",
