@@ -1,5 +1,48 @@
 [
  {
+  "slug": "psa-london-receiving-centre-tokyo-2018-precedent",
+  "title": "PSA Opens a London Receiving Centre on 19 January. Its 2018 Tokyo Office Waited Nearly Five Years for Local Grading.",
+  "category": "pokemon",
+  "filterBucket": "pokemon",
+  "tags": [
+   {
+    "label": "🃏 Pokémon",
+    "cls": "tag-pokemon"
+   }
+  ],
+  "excerpt": "PSA’s new UK centre, opening in London on 19 January 2027, will receive cards rather than grade them, and PSA has not yet said where UK submissions will be graded or what they will cost. When PSA opened a similar office in Tokyo in November 2018, cards were shipped to the US for grading until a local grading operation opened in 2023; in Canada and Germany the gap was about two years.",
+  "snapItems": [
+   {
+    "label": "PSA UK receiving centre opens",
+    "val": "19 Jan 2027",
+    "cls": "accent"
+   },
+   {
+    "label": "Items PSA graded in 2025",
+    "val": "Nearly 20 million",
+    "cls": ""
+   },
+   {
+    "label": "Tokyo: receiving office to local grading",
+    "val": "2018 → 2023",
+    "cls": "amber"
+   }
+  ],
+  "date": "2026-12-22",
+  "readtime": "4 min read",
+  "sources": [
+   "https://www.businesswire.com/news/home/20261215715839/en/PSA-to-Open-a-New-Receiving-Centre-in-the-UK-on-January-19-2027",
+   "https://www.psacard.com/articles/articleview/15799/psa-new-uk-receiving-center",
+   "https://www.kantopost.com/pokemon-tcg/psa-uk-receiving-2027/",
+   "https://www.psacard.com/articles/articleview/15763",
+   "https://www.si.com/collectibles/pokemon-powers-2025-psa-s-biggest-grading-year-in-company-history",
+   "https://globenewswire.com/news-release/2018/11/06/1645642/0/en/Strong-Trading-Card-Values-Compel-U-S-Company-to-Open-New-Tokyo-Office.html",
+   "https://sportscollectorsdigest.com/news/psa-card-grading-facility-japan-sports-cards-nippon-baseball",
+   "https://sportscollectorsdigest.com/news/psa-expands-grading-services-to-canada-europe-",
+   "https://www.tsn.ca/nhl/article/psa-officially-opens-canadian-grading-centre-to-help-ease-tariffs-for-card-collectors"
+  ]
+ },
+ {
   "slug": "dram-spot-prices-fall-contracts-rise-2018-2021-precedents",
   "title": "Memory Chip Spot Prices Are Falling While Contracts Still Rise. Here Is What Followed in 2018 and 2021.",
   "category": "precedents",
