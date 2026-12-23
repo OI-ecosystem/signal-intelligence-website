@@ -1,5 +1,49 @@
 [
  {
+  "slug": "bank-of-england-stablecoin-rules-japan-mica-precedents",
+  "title": "The Bank of England Has Finalised Its Stablecoin Rules. Here Is What Followed Japan’s and the EU’s Rules.",
+  "category": "crypto",
+  "filterBucket": "crypto",
+  "tags": [
+   {
+    "label": "⬡ Crypto",
+    "cls": "tag-crypto"
+   }
+  ],
+  "excerpt": "Rules alone have not quickly produced large local-currency stablecoins before: Japan’s 2022 law took effect in 2023, but its first licensed yen stablecoin launched only in October 2025, and euro stablecoins grew 128% in the year to June 2026 yet stayed at 0.22% of the dollar stablecoin market. The Bank of England published its final rules for systemic sterling stablecoins on 15 December, and those earlier paths are history, not a forecast.",
+  "snapItems": [
+   {
+    "label": "Initial issuance cap per systemic sterling stablecoin (BoE)",
+    "val": "£40bn",
+    "cls": "accent"
+   },
+   {
+    "label": "Minimum backing held as unremunerated BoE deposits",
+    "val": "30%",
+    "cls": ""
+   },
+   {
+    "label": "Euro stablecoin market cap, year to June 2026 (Decta)",
+    "val": "+128%",
+    "cls": "amber"
+   }
+  ],
+  "date": "2026-12-23",
+  "readtime": "5 min read",
+  "sources": [
+   "https://www.bankofengland.co.uk/paper/2026/ps/final-sterling-denominated-systemic-stablecoins-ps-and-code-of-practice",
+   "https://www.bankofengland.co.uk/paper/2025/cp/proposed-regulatory-regime-for-sterling-denominated-systemic-stablecoins",
+   "https://www.theblock.co/amp/post/405545/bank-of-england-drops-proposed-individual-holding-caps-for-sterling-stablecoins-sets-40-billion-issuance-guardrail",
+   "https://coinmarketcap.com/academy/article/bank-of-england-final-stablecoin-rules-40-billion-cap",
+   "https://www.regulationtomorrow.com/2026/12/uk-stablecoin-regime-bank-of-england-publishes-final-policy-statement-and-code-of-practice/",
+   "https://www.coindesk.com/policy/2022/06/03/japan-passes-landmark-stablecoin-bill-for-investor-protection-report",
+   "https://theblock.co/news/business/2025-10-27-japan-jpyc-launches-yen-stablecoin-376199",
+   "https://www.esma.europa.eu/publications-and-data/interactive-single-rulebook/mica/article-149-entry-force-and-application",
+   "https://www.theblock.co/news/regulation/2025-03-03-binance-delist-tether-other-non-mica-compliant-stablecoins-344182",
+   "https://cointelegraph.com/news/mica-euro-stablecoins-growth-casp-deadline-decta-report"
+  ]
+ },
+ {
   "slug": "psa-london-receiving-centre-tokyo-2018-precedent",
   "title": "PSA Opens a London Receiving Centre on 19 January. Its 2018 Tokyo Office Waited Nearly Five Years for Local Grading.",
   "category": "pokemon",
