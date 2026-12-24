@@ -1,5 +1,49 @@
 [
  {
+  "slug": "kaiser-nurses-ai-strike-writers-dockworkers-precedents",
+  "title": "25,000 Kaiser Nurses Struck Over AI. Hollywood Writers and Dockworkers Show How Earlier Technology Strikes Ended.",
+  "category": "ai",
+  "filterBucket": "ai",
+  "tags": [
+   {
+    "label": "◈ AI & Startups",
+    "cls": "tag-ai"
+   }
+  ],
+  "excerpt": "Earlier strikes over new technology have ended in rules rather than bans: Hollywood writers won limits on AI after a 148-day strike in 2023, and East Coast dockworkers traded automation rights for job guarantees in 2025. About 25,000 Kaiser Permanente nurses in California ended a two-day strike over AI on 23 December without a deal, and those earlier outcomes are history, not a forecast.",
+  "snapItems": [
+   {
+    "label": "Kaiser nurses represented by the CNA (AP)",
+    "val": "25,000",
+    "cls": "accent"
+   },
+   {
+    "label": "Kaiser facilities affected by the strike (AP)",
+    "val": "22",
+    "cls": ""
+   },
+   {
+    "label": "Length of the 2023 WGA writers' strike (Axios)",
+    "val": "148 days",
+    "cls": "amber"
+   }
+  ],
+  "date": "2026-12-24",
+  "readtime": "5 min read",
+  "sources": [
+   "https://abc7.com/post/ap-us-kaiser-nurses-strike/20186956/",
+   "https://thebusinessjournal.com/kaiser-nurses-strike-california-ai-concerns/",
+   "https://thenextweb.com/news/kaiser-nurses-strike-ai-ends-without-deal-california",
+   "https://www.cbsnews.com/news/wga-releases-details-on-tentative-deal-with-studios-ends-strike",
+   "https://www.axios.com/2023/09/27/wga-strike-end",
+   "https://www.npr.org/2023/09/26/1201936449/writers-strike-end-vote-wga-leadership",
+   "https://fortune.com/2024/10/04/dockworkers-strike-ends-automation-ai/",
+   "https://www.freightwaves.com/news/ila-usmx-reach-agreement-avoiding-strike-at-us-ports",
+   "https://www.npr.org/2025/06/11/nx-s1-5174160/video-game-strike-sag-aftra-agreement",
+   "https://www.pcgamer.com/gaming-industry/the-videogame-voice-actors-strike-officially-ends-as-performers-ratify-agreement-between-sag-aftra-and-publishers"
+  ]
+ },
+ {
   "slug": "bank-of-england-stablecoin-rules-japan-mica-precedents",
   "title": "The Bank of England Has Finalised Its Stablecoin Rules. Here Is What Followed Japan’s and the EU’s Rules.",
   "category": "crypto",
