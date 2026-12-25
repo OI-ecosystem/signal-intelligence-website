@@ -1,5 +1,56 @@
 [
  {
+  "slug": "chip-export-bill-blackwell-2022-2025-precedents",
+  "title": "Congress Has Sent Trump a Bill Keeping Nvidia’s Blackwell Out of China. Here Is What Followed the 2022 and 2025 Chip Curbs.",
+  "category": "precedents",
+  "filterBucket": "precedents",
+  "tags": [
+   {
+    "label": "📊 Historical Precedents",
+    "cls": "tag-hpi"
+   }
+  ],
+  "excerpt": "Earlier US chip curbs on China did not end with the first announcement: the 2022 rules were followed by a Nvidia workaround and a tighter rule a year later, and the 2025 H20 licence requirement cost Nvidia a $4.5 billion charge while its total revenue kept growing. Congress passed the Export Controls Modernization Act 331 to 0 in the House on 21 December and Nvidia fell 4.6% the next day, but those earlier outcomes are history, not a forecast.",
+  "snapItems": [
+   {
+    "label": "House vote on the chip export bill, 21 Dec 2026 (PBS)",
+    "val": "331–0",
+    "cls": "accent"
+   },
+   {
+    "label": "Nvidia shares, 22 Dec 2026 (Yahoo Finance)",
+    "val": "-4.6%",
+    "cls": ""
+   },
+   {
+    "label": "Nvidia H20 charge, quarter to April 2025 (Nvidia)",
+    "val": "$4.5bn",
+    "cls": "amber"
+   }
+  ],
+  "date": "2026-12-25",
+  "readtime": "5 min read",
+  "sources": [
+   "https://www.pbs.org/newshour/politics/watch-house-passes-bill-to-limit-ai-chip-exports-in-wake-of-nvidia-hearings-following-the-senate",
+   "https://www.manufacturingdive.com/news/congress-passes-bill-tightens-chip-export-controls-china-nvidia/886565/",
+   "https://www.aljazeera.com/news/2026/12/25/china-accuses-us-of-weaponising-trade-as-trump-to-sign-chip-export-bill",
+   "https://www.cbsnews.com/news/trump-says-he-will-sign-export-controls-bill-into-law/",
+   "https://finance.yahoo.com/markets/stocks/articles/stock-market-today-dec-22-224002891.html",
+   "https://www.sec.gov/Archives/edgar/data/1045810/000104581022000146/nvda-20220826.htm",
+   "https://www.cnbc.com/2022/08/31/nvidia-stock-falls-after-us-government-restricts-chip-sales-to-china.html",
+   "https://www.bis.gov/press-release/commerce-implements-new-export-controls-advanced-computing-semiconductor-manufacturing-items-peoples",
+   "https://www.euronews.com/2022/11/08/usa-china-chips-nvidia",
+   "https://www.bis.gov/press-release/commerce-strengthens-restrictions-advanced-computing-semiconductors-semiconductor-manufacturing-equipment",
+   "https://www.sec.gov/Archives/edgar/data/1045810/000104581024000028/q4fy24cfocommentary.htm",
+   "https://fidelity.com/news/article/technology/202504152238RTRSNEWSCOMBINED_L4N3QT1OA_1",
+   "https://sec.gov/Archives/edgar/data/1045810/000104581025000115/q1fy26pr.htm",
+   "https://en.people.cn/n3/2025/0731/c90000-20347686.html",
+   "https://investor.nvidia.com/news/press-release-details/2025/NVIDIA-Announces-Financial-Results-for-Second-Quarter-Fiscal-2026/",
+   "https://www.aljazeera.com/economy/2025/12/9/trump-clears-way-for-sale-of-powerful-nvidia-h200-chips-to-china",
+   "https://www.sec.gov/Archives/edgar/data/0001045810/000104581026000101/nvda-20261025.htm"
+  ]
+ },
+ {
   "slug": "kaiser-nurses-ai-strike-writers-dockworkers-precedents",
   "title": "25,000 Kaiser Nurses Struck Over AI. Hollywood Writers and Dockworkers Show How Earlier Technology Strikes Ended.",
   "category": "ai",
