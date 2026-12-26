@@ -1,5 +1,50 @@
 [
  {
+  "slug": "philippines-pokemon-card-laundering-probe-art-precedents",
+  "title": "Philippine Investigators Say Pokémon Cards Were Used to Launder Money. Here Is What Followed When Art Faced the Same Question.",
+  "category": "pokemon",
+  "filterBucket": "pokemon",
+  "tags": [
+   {
+    "label": "🃏 Pokémon",
+    "cls": "tag-pokemon"
+   }
+  ],
+  "excerpt": "When high-value art was linked to laundering before, it took years of cases and reports before Europe and the UK wrote art into their anti-money-laundering rules in 2020, and in 2022 the US decided against new rules for paintings. The Philippine investigation into 15 people over Pokémon cards is at a much earlier stage: no charges have been filed, and the NBI has already said some of those watched are legitimate traders.",
+  "snapItems": [
+   {
+    "label": "People on the DOJ lookout order, 11 Dec 2026 (Daily Tribune)",
+    "val": "15",
+    "cls": "accent"
+   },
+   {
+    "label": "Value of a single card, as cited by the NBI (Rolling Stone PH)",
+    "val": "Up to ₱17m",
+    "cls": ""
+   },
+   {
+    "label": "UK art anti-laundering threshold since 30 Jun 2026 (HMRC)",
+    "val": "£10,000",
+    "cls": "amber"
+   }
+  ],
+  "date": "2026-12-26",
+  "readtime": "5 min read",
+  "sources": [
+   "https://www.gmanetwork.com/news/topstories/nation/1012430/doj-issues-lookout-order-vs-15-persons-over-pokemon-cards-money-laundering-probe/story/",
+   "https://tribune.net.ph/2026/12/12/doj-watchlist-puts-greenhills-collectibles-trade-under-scrutiny",
+   "https://rollingstonephilippines.com/state-of-affairs/state-of-affairs-news/pokemon-cards-philippine-money-laundering-investigation/",
+   "https://www.gmanetwork.com/news/topstories/nation/1012718/nbi-seeks-temporary-recall-of-lookout-bulletins-vs-pokemon-card-traders/story/",
+   "https://www.guinnessworldrecords.com/news/2026/2/logan-pauls-rare-pokemon-card-becomes-most-expensive-ever-sold-in-record-setting-auction",
+   "https://www.justice.gov/usao-cdca/pr/united-states-seeks-recover-more-1-billion-obtained-corruption-involving-malaysian",
+   "https://www.theartnewspaper.com/2019/12/27/is-the-art-trade-ready-for-new-eu-law-calling-for-tough-action-on-dirty-money",
+   "https://www.gov.uk/hmrc-internal-manuals/economic-crime-supervision-handbook/ecsh54525",
+   "https://www.hsgac.senate.gov/?p=107557",
+   "https://home.treasury.gov/news/press-releases/jy0588",
+   "https://www.hhrartlaw.com/2022/04/u-s-treasury-study-rejects-immediate-need-for-new-regulation-of-art-market/"
+  ]
+ },
+ {
   "slug": "chip-export-bill-blackwell-2022-2025-precedents",
   "title": "Congress Has Sent Trump a Bill Keeping Nvidia’s Blackwell Out of China. Here Is What Followed the 2022 and 2025 Chip Curbs.",
   "category": "precedents",
