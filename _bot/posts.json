@@ -1,5 +1,47 @@
 [
  {
+  "slug": "anthropic-speed-limit-asilomar-gain-of-function-precedents",
+  "title": "Anthropic Kept Its Newest Model Off Self-Improvement Work for 14 Days. Asilomar and the 2014 Virus Pause Show How Research Pauses Ended Before.",
+  "category": "ai",
+  "filterBucket": "ai",
+  "tags": [
+   {
+    "label": "◈ AI & Startups",
+    "cls": "tag-ai"
+   }
+  ],
+  "excerpt": "Yes, scientists have paused their own research before: biologists halted some recombinant DNA experiments from 1974 until the 1975 Asilomar conference, and the US paused funding for some virus research from 2014 to 2017, and both pauses ended in written rules rather than bans. Anthropic said on 21 December that a 14-day pilot cut the share of its newest model’s compute spent on capabilities work to about 0.3%, from about 12% for its previous model, and those earlier outcomes are history, not a forecast.",
+  "snapItems": [
+   {
+    "label": "Waiting period after Model 8 finished training (Anthropic)",
+    "val": "14 days",
+    "cls": "accent"
+   },
+   {
+    "label": "Compute on capabilities work, Model 8 vs Model 7 (Anthropic)",
+    "val": "0.3% vs 12%",
+    "cls": ""
+   },
+   {
+    "label": "US gain-of-function funding pause (NIH)",
+    "val": "Oct 2014 – Dec 2017",
+    "cls": "amber"
+   }
+  ],
+  "date": "2026-12-28",
+  "readtime": "5 min read",
+  "sources": [
+   "https://anthropic.com/news/piloting-a-speed-limit",
+   "https://cointelegraph.com/news/anthropic-tests-14-day-speed-limit-on-ai-models-building-successors",
+   "https://www.bleepingcomputer.com/news/security/openai-pauses-eim1-model-after-ai-agents-go-off-task-plan-wedding/",
+   "https://profiles.nlm.nih.gov/spotlight/cd/feature/dna",
+   "https://embryo.asu.edu/pages/asilomar-conference-1975",
+   "https://www.genome.gov/25520305",
+   "https://grants.nih.gov/grants/guide/notice-files/NOT-OD-17-071.html",
+   "https://pmc.ncbi.nlm.nih.gov/articles/PMC7128689"
+  ]
+ },
+ {
   "slug": "bitcoin-back-to-back-losing-years-2014-2018-2022-precedents",
   "title": "Bitcoin Is Set for Its First Back-to-Back Losing Years. Here Is What Followed Its Losing Years in 2014, 2018 and 2022.",
   "category": "crypto",
