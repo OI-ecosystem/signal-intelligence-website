@@ -1,5 +1,52 @@
 [
  {
+  "slug": "vancouver-pokemon-card-heist-target-2021-japan-precedents",
+  "title": "Thieves Took $300,000 of Pokémon Cards From a Vancouver Shop on Christmas Day. Target in 2021 and Japan’s Card Shops Show How Sellers Responded Before.",
+  "category": "pokemon",
+  "filterBucket": "pokemon",
+  "tags": [
+   {
+    "label": "🃏 Pokémon",
+    "cls": "tag-pokemon"
+   }
+  ],
+  "excerpt": "When demand for Pokémon cards turned into crime before, sellers tightened their own security rather than stopping sales for long: Target pulled cards from its US stores in May 2021 and brought Pokémon back within about three weeks with a two-item limit, and Japanese shops hit by thefts in 2022 and 2023 turned to safes and display copies. The Vancouver break-in on 25 December fits that pattern, and police are now asking card shops to harden their premises.",
+  "snapItems": [
+   {
+    "label": "Pokémon cards taken in the 25 Dec 2026 Vancouver break-in (VPD)",
+    "val": "About $300,000",
+    "cls": "accent"
+   },
+   {
+    "label": "Time from Target’s in-store halt to Pokémon’s return, 2021 (Fortune, GameSpot)",
+    "val": "About 3 weeks",
+    "cls": ""
+   },
+   {
+    "label": "Cards stolen from one Tokyo shop, Aug 2022 (FOX Business, citing WSJ)",
+    "val": "About 540",
+    "cls": "amber"
+   }
+  ],
+  "date": "2026-12-30",
+  "readtime": "5 min read",
+  "sources": [
+   "https://vpd.ca/news/2026/12/29/vpd-issues-advisory-to-collector-card-shops-after-one-location-targeted-twice",
+   "https://www.ctvnews.ca/vancouver/article/vancouver-police-warn-retailers-after-300k-in-pokemon-cards-stolen-on-christmas/",
+   "https://vpd.ca/news/2026/08/05/high-value-pokemon-cards-stolen-in-commercial-break-in/",
+   "https://mobilesyrup.com/2026/12/01/rcmp-warns-about-pokemon-card-stealing-thieves-in-vancouver/",
+   "https://globalnews.ca/news/11724701/pokemon-card-thefts-bc",
+   "https://www.ctvnews.ca/world/article/pokemon-cards-are-igniting-an-international-crime-spree/",
+   "https://www.guinnessworldrecords.com/news/2026/2/logan-pauls-rare-pokemon-card-becomes-most-expensive-ever-sold-in-record-setting-auction",
+   "https://pokemon.cardsrealm.com/en-us/articles/psa-10-glaceon-lvx-sells-for-us-528000-setting-auction-record",
+   "https://www.nbcnews.com/news/us-news/target-halts-sale-trading-cards-including-pok-mon-over-safety-n1267442",
+   "https://fortune.com/2021/05/14/target-pulls-pokemon-baseball-trading-cards/",
+   "https://www.gamespot.com/articles/select-pokemon-cards-will-be-back-for-sale-at-target-this-week/1100-6492306",
+   "https://www.turnto23.com/news/national/target-has-begun-selling-pokemon-cards-in-stores-again-still-not-selling-sports-cards",
+   "https://www.fox4news.com/news/japan-rocked-by-pokemon-card-crime-spree-as-thieves-go-to-extravagant-lengths-to-steal-from-shops-report"
+  ]
+ },
+ {
   "slug": "gold-falls-cuba-strike-1991-2003-2022-precedents",
   "title": "Gold Fell After the US Strike on Cuba. It Also Fell as the 1991 and 2003 Wars Began.",
   "category": "precedents",
