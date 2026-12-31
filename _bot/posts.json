@@ -1,5 +1,49 @@
 [
  {
+  "slug": "bittensor-chain-halt-tao-exploit-2024-bnb-2022-precedents",
+  "title": "Bittensor Halted Its Chain After a TAO Exploit. Here Is What Followed Its 2024 Halt and BNB Chain’s in 2022.",
+  "category": "crypto",
+  "filterBucket": "crypto",
+  "tags": [
+   {
+    "label": "⬡ Crypto",
+    "cls": "tag-crypto"
+   }
+  ],
+  "excerpt": "Pausing a blockchain after an exploit has kept a share of the stolen funds in reach before, but not the part already bridged away: in October 2022 about $429 million of the BNB taken from BNB Chain’s bridge stayed on the halted chain while $100 million to $130 million left it. Bittensor’s halt on 30 December followed the same shape, with about 91,000 TAO recovered and 159,000 TAO gone over bridges; how this one ends is not yet known.",
+  "snapItems": [
+   {
+    "label": "TAO moved in the 30 Dec exploit (CoinDesk)",
+    "val": "~230,000",
+    "cls": "accent"
+   },
+   {
+    "label": "Halt of ordinary transactions, 30 Dec (Cryptonews)",
+    "val": "~11 hours",
+    "cls": ""
+   },
+   {
+    "label": "TAO recovered, per co-founder (Cointelegraph)",
+    "val": "91,000",
+    "cls": "amber"
+   }
+  ],
+  "date": "2026-12-31",
+  "readtime": "4 min read",
+  "sources": [
+   "https://www.coindesk.com/tech/2026/12/30/bittensor-founder-pledges-to-repay-users-after-reported-usd36-million-tao-hack",
+   "https://finance.yahoo.com/markets/crypto/articles/bittensor-halts-chain-230-000-142613622.html",
+   "https://www.tradingview.com/news/cointelegraph:b068c3b8c094b:0-bittensor-co-founder-pledges-to-repay-users-after-39m-hack/",
+   "https://www.theblock.co/post/303235/bittensor-halts-network-after-reported-security-attack-on-wallets-zachxbt",
+   "https://www.theblock.co/post/303547/bittensor-exploit",
+   "https://cointelegraph.com/news/bittensor-network-halt-8m-theft",
+   "https://cryptoslate.com/bittensor-suffers-8-million-exploit-tao-price-tumbles-to-six-month-low/",
+   "https://www.theblock.co/post/175437/biance-bnb-chain-is-back-up-after-bridge-exploit",
+   "https://fortune.com/crypto/2022/10/06/binance-smart-chain-halts-after-exploit",
+   "https://hotfix.coindesk.com/business/2022/10/06/binance-linked-bnb-price-falls-close-to-4-on-hack-rumors"
+  ]
+ },
+ {
   "slug": "vancouver-pokemon-card-heist-target-2021-japan-precedents",
   "title": "Thieves Took $300,000 of Pokémon Cards From a Vancouver Shop on Christmas Day. Target in 2021 and Japan’s Card Shops Show How Sellers Responded Before.",
   "category": "pokemon",
