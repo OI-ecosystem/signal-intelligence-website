@@ -1,5 +1,47 @@
 [
  {
+  "slug": "oracle-broadcom-vendor-financing-lucent-nortel-precedents",
+  "title": "Oracle Can Borrow Up to $15.7 Billion From a Chip Supplier. Lucent and Nortel Show What Followed Vendor Financing in 2000.",
+  "category": "ai",
+  "filterBucket": "ai",
+  "tags": [
+   {
+    "label": "◈ AI & Startups",
+    "cls": "tag-ai"
+   }
+  ],
+  "excerpt": "Suppliers lending customers the money to buy their own equipment has happened before at scale: Lucent committed $5.7 billion of customer credit in 2000, and when its borrowers failed, the loans became losses in the telecom bust that followed. Oracle’s new facility of up to $15.7 billion, which The Information reports comes from Broadcom to buy OpenAI’s chips, has the same basic shape, but the borrower is far larger and the lender far richer, and history does not tell us how this one ends.",
+  "snapItems": [
+   {
+    "label": "Loan Oracle may draw until 29 Mar 2029 (SiliconANGLE)",
+    "val": "$15.7bn",
+    "cls": "accent"
+   },
+   {
+    "label": "Fixed interest rate, secured on the equipment (247 Wall St)",
+    "val": "5.5%",
+    "cls": ""
+   },
+   {
+    "label": "Customer credit Lucent committed in 2000 (eWEEK)",
+    "val": "$5.7bn",
+    "cls": "amber"
+   }
+  ],
+  "date": "2027-01-01",
+  "readtime": "5 min read",
+  "sources": [
+   "https://siliconangle.com/2026/12/30/oracle-reportedly-borrowing-up-to-15-7b-from-broadcom-to-buy-openai-chips/",
+   "https://247wallst.com/investing/2026/12/30/why-broadcom-bankrolling-oracles-chip-purchases-for-openai-would-matter/",
+   "https://finance.yahoo.com/news/oracle-secures-16bn-broadcom-loan-105844653.html",
+   "https://www.eweek.com/news/vendor-financing-backfires/",
+   "https://www.computerworld.com/article/1417236/tough-times-for-nortel-and-lucent.html",
+   "https://www.irishtimes.com/business/lucent-secures-6-5bn-to-restructure-1.284462",
+   "https://telecoms.com/3422/nortel-files-for-chapter-11-bankruptcy-protection/",
+   "https://www.cbc.ca/news/business/nortel-networks-files-for-bankruptcy-protection-1.803001"
+  ]
+ },
+ {
   "slug": "bittensor-chain-halt-tao-exploit-2024-bnb-2022-precedents",
   "title": "Bittensor Halted Its Chain After a TAO Exploit. Here Is What Followed Its 2024 Halt and BNB Chain’s in 2022.",
   "category": "crypto",
