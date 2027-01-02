@@ -1,5 +1,50 @@
 [
  {
+  "slug": "refined-copper-tariff-2025-copper-2018-aluminium-precedents",
+  "title": "The US Has Put a 15% Tariff on Refined Copper. Here Is What Followed the 2025 Copper and 2018 Aluminium Tariffs.",
+  "category": "precedents",
+  "filterBucket": "precedents",
+  "tags": [
+   {
+    "label": "📊 Historical Precedents",
+    "cls": "tag-hpi"
+   }
+  ],
+  "excerpt": "Yes, and the moves reversed fast: when a 50% copper tariff was announced in July 2025, US copper futures closed 13% higher in a day, then fell more than 20% three weeks later when refined metal was left out, and in 2018 the US aluminium premium jumped and slipped with each tariff headline. On 31 December, Comex copper rose as much as 18.6% after the White House set a 15% tariff on refined copper imports from 1 January, but these precedents describe past paths, not a forecast.",
+  "snapItems": [
+   {
+    "label": "Comex copper intraday rise, 31 Dec 2026 (Reuters)",
+    "val": "+18.6%",
+    "cls": "accent"
+   },
+   {
+    "label": "US tariff on refined copper from 1 Jan 2027 (White House)",
+    "val": "15%",
+    "cls": ""
+   },
+   {
+    "label": "Comex fall after refined copper was exempted, 31 Jul 2025 (S&P Global)",
+    "val": "-20%+",
+    "cls": "amber"
+   }
+  ],
+  "date": "2027-01-02",
+  "readtime": "5 min read",
+  "sources": [
+   "https://whitehouse.gov/fact-sheets/2026/12/fact-sheet-president-donald-j-trump-addresses-national-security-risks-by-protecting-the-american-copper-refining-industry",
+   "https://finance.yahoo.com/economy/policy/articles/trump-signs-proclamation-imposing-15-025544416.html",
+   "https://mining.com.au/copper-surges-over-9-as-trump-imposes-us-import-tariffs/",
+   "https://boereport.com/2026/12/31/oil-top-gainer-among-commodities-in-2026-precious-metals-take-a-beating/",
+   "https://www.spglobal.com/commodity-insights/en/news-research/latest-news/metals/070925-factbox-trumps-50-copper-tariff-plan-sends-us-prices-to-record-highs",
+   "https://www.forbes.com.au/news/world-news/copper-prices-surge-to-record-high-in-largest-increase-since-80s-heres-why/",
+   "https://www.mining.com/?p=1183100",
+   "https://www.whitehouse.gov/fact-sheets/2025/07/fact-sheet-president-donald-j-trump-takes-action-to-address-the-threat-to-national-security-from-imports-of-copper/",
+   "https://www.spglobal.com/commodity-insights/en/news-research/latest-news/metals/073125-factbox-us-copper-prices-tumble-in-response-to-scaled-back-tariffs",
+   "https://www.argusmedia.com/en/news-and-insights/latest-market-news/2715881-cu-plummets-as-us-spares-cathodes-from-tariff-update",
+   "https://ca.investing.com/news/economy-news/columnan-aluminium-mirror-on-trumps-tariff-tornado-andy-home-1086994"
+  ]
+ },
+ {
   "slug": "oracle-broadcom-vendor-financing-lucent-nortel-precedents",
   "title": "Oracle Can Borrow Up to $15.7 Billion From a Chip Supplier. Lucent and Nortel Show What Followed Vendor Financing in 2000.",
   "category": "ai",
